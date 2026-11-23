@@ -259,10 +259,10 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/apply/69pier)
-- [Membrii 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/members/69pier)
-- [Reclamatii 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/reports/69pier)
-- [Rapoarte de activitate 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/factio69piereports/69pier)
-- [Loguri 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/logs/69pier)
-- [Lista cu aplicatii 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/applications/69pier)
-- [Pagina cu Waruri](http://www.rpg.b-zone.ro/wars/)
+- [Aplica in 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/apply/69pier)
+- [Membrii 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/members/69pier)
+- [Reclamatii 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/reports/69pier)
+- [Rapoarte de activitate 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/factio69piereports/69pier)
+- [Loguri 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/logs/69pier)
+- [Lista cu aplicatii 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/applications/69pier)
+- [Pagina cu Waruri](https://www.rpg.b-zone.ro/wars/)

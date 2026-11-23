@@ -15,7 +15,7 @@ To be able to play on B-Zone's SA:MP server, you need 2 elements:
 # Download GTA San Andreas
 
 ## Downloading and installing the game using a virtual drive (.iso)
-1. To download the GTA San Andreas game, you need the [µTorrent](http://www.utorrent.com/intl/en/downloads/complete/track/stable/os/windows) application.
+1. To download the GTA San Andreas game, you need the [µTorrent](https://www.utorrent.com/intl/en/downloads/complete/track/stable/os/windows) application.
 2. Downloading the iso image is facilitated by [this torrent (magnet) (3.95 GB)](magnet:?xt=urn:btih:6abb5be16784ee66dd2f1dbd5cb86730464974e0&dn=Grand+Theft+Auto+San+Andreas-HOODLUM+&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Fexodus.desync.com%3A6969) which you need to access.
 3. The µTorrent application will start downloading the GTA San Andreas game.
 4. After completing the game download, you will find a file named ***hlm-gtasa.iso***. To open this file, there are several solutions, the most efficient being the use of [Daemon Tools](http://www.disk-tools.com/download/daemon) software.

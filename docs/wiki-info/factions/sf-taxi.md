@@ -166,9 +166,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi Utile
 
-- [Aplica in SF Taxi](http://www.rpg.b-zone.ro/factions/apply/sftaxi)
-- [Membrii SF Taxi](http://www.rpg.b-zone.ro/factions/members/sftaxi)
-- [Reclamatii SF Taxi](http://www.rpg.b-zone.ro/factions/reports/sftaxi)
-- [Rapoarte de activitate SF Taxi](http://www.rpg.b-zone.ro/factions/factionReports/sftaxi)
-- [Loguri SF Taxi](http://www.rpg.b-zone.ro/factions/logs/sftaxi)
-- [Lista cu aplicatii SF Taxi](http://www.rpg.b-zone.ro/factions/applications/sftaxi)
+- [Aplica in SF Taxi](https://www.rpg.b-zone.ro/factions/apply/sftaxi)
+- [Membrii SF Taxi](https://www.rpg.b-zone.ro/factions/members/sftaxi)
+- [Reclamatii SF Taxi](https://www.rpg.b-zone.ro/factions/reports/sftaxi)
+- [Rapoarte de activitate SF Taxi](https://www.rpg.b-zone.ro/factions/factionReports/sftaxi)
+- [Loguri SF Taxi](https://www.rpg.b-zone.ro/factions/logs/sftaxi)
+- [Lista cu aplicatii SF Taxi](https://www.rpg.b-zone.ro/factions/applications/sftaxi)

@@ -186,9 +186,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in School Instructors SF](http://www.rpg.b-zone.ro/factions/apply/sfinstructors)
-- [Membrii School Instructors SF](http://www.rpg.b-zone.ro/factions/members/sfinstructors)
-- [Reclamatii School Instructors SF](http://www.rpg.b-zone.ro/factions/reports/sfinstructors)
-- [Rapoarte de activitate School Instructors SF](http://www.rpg.b-zone.ro/factions/factionReports/sfinstructors)
-- [Loguri School Instructors SF](http://www.rpg.b-zone.ro/factions/logs/sfinstructors)
-- [Lista cu aplicatii School Instructors SF](http://www.rpg.b-zone.ro/factions/applications/sfinstructors)
+- [Aplica in School Instructors SF](https://www.rpg.b-zone.ro/factions/apply/sfinstructors)
+- [Membrii School Instructors SF](https://www.rpg.b-zone.ro/factions/members/sfinstructors)
+- [Reclamatii School Instructors SF](https://www.rpg.b-zone.ro/factions/reports/sfinstructors)
+- [Rapoarte de activitate School Instructors SF](https://www.rpg.b-zone.ro/factions/factionReports/sfinstructors)
+- [Loguri School Instructors SF](https://www.rpg.b-zone.ro/factions/logs/sfinstructors)
+- [Lista cu aplicatii School Instructors SF](https://www.rpg.b-zone.ro/factions/applications/sfinstructors)

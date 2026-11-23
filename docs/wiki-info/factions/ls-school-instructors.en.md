@@ -184,9 +184,9 @@ With this command, those who are designated with the tester function by the fact
 
 ## Useful Links
 
-- [Apply to School Instructors LS](http://www.rpg.b-zone.ro/factions/apply/lsinstructors)
-- [School Instructors LS Members](http://www.rpg.b-zone.ro/factions/members/lsinstructors)
-- [School Instructors LS Complaints](http://www.rpg.b-zone.ro/factions/reports/lsinstructors)
-- [School Instructors LS Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/lsinstructors)
-- [School Instructors LS Logs](http://www.rpg.b-zone.ro/factions/logs/lsinstructors)
-- [School Instructors LS Application List](http://www.rpg.b-zone.ro/factions/applications/lsinstructors)
+- [Apply to School Instructors LS](https://www.rpg.b-zone.ro/factions/apply/lsinstructors)
+- [School Instructors LS Members](https://www.rpg.b-zone.ro/factions/members/lsinstructors)
+- [School Instructors LS Complaints](https://www.rpg.b-zone.ro/factions/reports/lsinstructors)
+- [School Instructors LS Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/lsinstructors)
+- [School Instructors LS Logs](https://www.rpg.b-zone.ro/factions/logs/lsinstructors)
+- [School Instructors LS Application List](https://www.rpg.b-zone.ro/factions/applications/lsinstructors)

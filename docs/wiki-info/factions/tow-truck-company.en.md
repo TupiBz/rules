@@ -140,9 +140,9 @@ Through this command you can fill a player's fuel canister to use later.
 
 ## Useful Links
 
-- [Apply to Tow Truck Company](http://www.rpg.b-zone.ro/factions/apply/ttc)
-- [Tow Truck Company Members](http://www.rpg.b-zone.ro/factions/members/ttc)
-- [Tow Truck Company Complaints](http://www.rpg.b-zone.ro/factions/reports/ttc)
-- [Tow Truck Company Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/ttc)
-- [Tow Truck Company Logs](http://www.rpg.b-zone.ro/factions/logs/ttc)
-- [Tow Truck Company Applications List](http://www.rpg.b-zone.ro/factions/applications/ttc)
+- [Apply to Tow Truck Company](https://www.rpg.b-zone.ro/factions/apply/ttc)
+- [Tow Truck Company Members](https://www.rpg.b-zone.ro/factions/members/ttc)
+- [Tow Truck Company Complaints](https://www.rpg.b-zone.ro/factions/reports/ttc)
+- [Tow Truck Company Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/ttc)
+- [Tow Truck Company Logs](https://www.rpg.b-zone.ro/factions/logs/ttc)
+- [Tow Truck Company Applications List](https://www.rpg.b-zone.ro/factions/applications/ttc)

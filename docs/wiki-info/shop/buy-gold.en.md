@@ -8,7 +8,7 @@ icon: material/currency-usd
     ![Gold shop B-Zone](/images/wiki/general/Gold_shop_bzone.png){ width=300" }
 </figure>
 
-The main source of obtaining gold (the premium currency of the B-Zone RPG server) is represented by [RPG Website](http://rpg.b-zone.ro).
+The main source of obtaining gold (the premium currency of the B-Zone RPG server) is represented by [RPG Website](https://www.rpg.b-zone.ro).
 
 ## How to buy gold?
 

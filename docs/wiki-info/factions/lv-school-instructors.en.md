@@ -185,9 +185,9 @@ With this command those designated as testers by the faction leader can go on du
 
 ## Useful Links
 
-- [Apply to School Instructors LV](http://www.rpg.b-zone.ro/factions/apply/lvinstructors)
-- [School Instructors LV Members](http://www.rpg.b-zone.ro/factions/members/lvinstructors)
-- [School Instructors LV Complaints](http://www.rpg.b-zone.ro/factions/reports/lvinstructors)
-- [School Instructors LV Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/lvinstructors)
-- [School Instructors LV Logs](http://www.rpg.b-zone.ro/factions/logs/lvinstructors)
-- [School Instructors LV Application List](http://www.rpg.b-zone.ro/factions/applications/lvinstructors)
+- [Apply to School Instructors LV](https://www.rpg.b-zone.ro/factions/apply/lvinstructors)
+- [School Instructors LV Members](https://www.rpg.b-zone.ro/factions/members/lvinstructors)
+- [School Instructors LV Complaints](https://www.rpg.b-zone.ro/factions/reports/lvinstructors)
+- [School Instructors LV Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/lvinstructors)
+- [School Instructors LV Logs](https://www.rpg.b-zone.ro/factions/logs/lvinstructors)
+- [School Instructors LV Application List](https://www.rpg.b-zone.ro/factions/applications/lvinstructors)

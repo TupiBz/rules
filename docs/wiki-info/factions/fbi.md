@@ -309,9 +309,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/apply/fbi)
-- [Membrii Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/members/fbi)
-- [Reclamatii Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/reports/fbi)
-- [Rapoarte de activitate Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/factiofbieports/fbi)
-- [Loguri Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/logs/fbi)
-- [Lista cu aplicatii Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/applications/fbi)
+- [Aplica in Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/apply/fbi)
+- [Membrii Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/members/fbi)
+- [Reclamatii Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/reports/fbi)
+- [Rapoarte de activitate Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/factiofbieports/fbi)
+- [Loguri Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/logs/fbi)
+- [Lista cu aplicatii Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/applications/fbi)

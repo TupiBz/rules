@@ -164,9 +164,9 @@ Through this command, those designated with the tester function by the faction l
 
 ## Useful Links
 
-- [Apply to LV Taxi](http://www.rpg.b-zone.ro/factions/apply/lvtaxi)
-- [LV Taxi Members](http://www.rpg.b-zone.ro/factions/members/lvtaxi)
-- [LV Taxi Complaints](http://www.rpg.b-zone.ro/factions/reports/lvtaxi)
-- [LV Taxi Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/lvtaxi)
-- [LV Taxi Logs](http://www.rpg.b-zone.ro/factions/logs/lvtaxi)
-- [LV Taxi Applications List](http://www.rpg.b-zone.ro/factions/applications/lvtaxi)
+- [Apply to LV Taxi](https://www.rpg.b-zone.ro/factions/apply/lvtaxi)
+- [LV Taxi Members](https://www.rpg.b-zone.ro/factions/members/lvtaxi)
+- [LV Taxi Complaints](https://www.rpg.b-zone.ro/factions/reports/lvtaxi)
+- [LV Taxi Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/lvtaxi)
+- [LV Taxi Logs](https://www.rpg.b-zone.ro/factions/logs/lvtaxi)
+- [LV Taxi Applications List](https://www.rpg.b-zone.ro/factions/applications/lvtaxi)

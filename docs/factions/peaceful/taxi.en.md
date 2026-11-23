@@ -267,6 +267,6 @@ When issuing a fine, you are required to post it on the forum within 48 hours in
 
 ## 12. Complaints
 
-<span style="color:var(--pink);">12.1</span> Evidence in complaints must be uploaded to [imgur.com](http://imgur.com/), [google photos](https://photos.google.com/), [postimages.org](https://postimages.org/), [streamable.com](https://streamable.com/), or [Youtube](https://youtube.com/upload). If the evidence is not uploaded to these platforms, the leader will not access it. The leader does not risk their PC data.
+<span style="color:var(--pink);">12.1</span> Evidence in complaints must be uploaded to [imgur.com](https://imgur.com/), [google photos](https://photos.google.com/), [postimages.org](https://postimages.org/), [streamable.com](https://streamable.com/), or [Youtube](https://youtube.com/upload). If the evidence is not uploaded to these platforms, the leader will not access it. The leader does not risk their PC data.
 
 <span style="color:var(--pink);">12.2</span> It is strictly forbidden to randomly complain (open PMs) to a faction colleague or from another taxi company with the aim of causing trouble, hindering them, the situation not directly affecting you beforehand (violation of this rule is punishable according to the severity of the situation, <span style="color:red;">sanction: Verbal Warning</span> <span style="color:var(--pink);">and ignoring PMs</span> for the first offense, or <span style="color:red;">Faction Warn</span> or <span style="color:red;">Dismissal</span> if repeated).

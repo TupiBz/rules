@@ -38,4 +38,4 @@ Websiteul va va redirectiona catre un formular similar cu cel al reclamatiilor c
 
 ## Legaturi externe
 
-[Lista reclamatiilor serverului RPG](http://www.rpg.b-zone.ro/players/reports)
+[Lista reclamatiilor serverului RPG](https://www.rpg.b-zone.ro/players/reports)

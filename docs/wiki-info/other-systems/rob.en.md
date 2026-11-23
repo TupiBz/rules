@@ -204,7 +204,8 @@ To rob a bank you need:
 ### Robbery process
 
 * If there are at least 4 members in the team, the team creator will see on the table displayed by typing the /rob command, an option called "Next Step".
-* This option will send the team creator to a list of 21 locations from which they can choose the one to be robbed.
+* This option will send the team creator to a list of 21 locations from which they can choose the one to be robbed. The list doesn't show which locations are already taken by other teams.
+* When a location is chosen, each member consumes 3 Robbery Points. If the chosen location is already taken by another team, your team automatically gets a random free location in the same city (or in another city, if all locations in that city are taken). If all 21 locations are taken, no points are consumed and you will have to try again later.
 * Once a location is chosen, all members will receive access to the /rc chat, visible only to that team.
 
 
@@ -217,7 +218,7 @@ Available roles are:
 - *Scout* - has the mission to go to a certain location to rent weapons, after which they must go to the robbery location, climb on a neighboring roof and destroy the 4 surveillance cameras.
 - *Gas Man* - has the mission to go to a certain location to rent smoke grenades. At the right time, they will be notified to throw approximately 10 smoke grenades in front of the store.
 
-* If all members have a role assigned, the team leader will have the option to move to the next step (by typing the /rob command). After moving to the next step, each member will receive their mission and will head to the necessary location. Also, each member will consume 3 Robbery Points.
+* If all members have a role assigned, the team leader will have the option to move to the next step (by typing the /rob command). After moving to the next step, each member will receive their mission and will head to the necessary location.
 
 * Once the missions of the 4 roles have been completed, the entire team receives permission to enter the store and start the robbery. A member can steal a certain number of jewelry at once, depending on skill:
 

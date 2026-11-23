@@ -191,4 +191,4 @@ Comanda /top va afisa numele gang-urilor care detin teritoriile pentru cele 2 no
 Pentru a parasi runda de war se poate utiliza aceasta comanda, insa timp de 3 minute nu veti mai putea re-intra.
 
 ## Legaturi externe
-[**Pagina warurilor**](http://www.rpg.b-zone.ro/wars)
+[**Pagina warurilor**](https://www.rpg.b-zone.ro/wars)

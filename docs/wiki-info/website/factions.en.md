@@ -8,7 +8,7 @@ icon: material/shield-account
 
 Factions are special groups that server players can join. If you don't want to be simple civilians, you can integrate into a faction. Correlating factions with real life, they represent, to a certain extent, a stable job.
 
-[**Factions** RPG](http://www.rpg.b-zone.ro/factions)
+[**Factions** RPG](https://www.rpg.b-zone.ro/factions)
 
 The page has a list with information structured in several tables, each table including:
 

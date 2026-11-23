@@ -259,10 +259,10 @@ Through this command those who are designated with the function of tester by the
 
 ## Useful Links
 
-- [Apply to 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/apply/69pier)
-- [Members 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/members/69pier)
-- [Complaints 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/reports/69pier)
-- [Activity Reports 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/factio69piereports/69pier)
-- [Logs 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/logs/69pier)
-- [Applications List 69 Pier Mobs](http://www.rpg.b-zone.ro/factions/applications/69pier)
-- [Wars Page](http://www.rpg.b-zone.ro/wars/)
+- [Apply to 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/apply/69pier)
+- [Members 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/members/69pier)
+- [Complaints 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/reports/69pier)
+- [Activity Reports 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/factio69piereports/69pier)
+- [Logs 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/logs/69pier)
+- [Applications List 69 Pier Mobs](https://www.rpg.b-zone.ro/factions/applications/69pier)
+- [Wars Page](https://www.rpg.b-zone.ro/wars/)

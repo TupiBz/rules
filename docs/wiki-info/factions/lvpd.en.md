@@ -377,9 +377,9 @@ Through this command those who are designated with the tester function by the fa
 
 ## Useful Links
 
-- [Apply to LV Police Department](http://www.rpg.b-zone.ro/factions/apply/lvpd)
-- [LV Police Department Members](http://www.rpg.b-zone.ro/factions/members/lvpd)
-- [LV Police Department Complaints](http://www.rpg.b-zone.ro/factions/reports/lvpd)
-- [LV Police Department Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/lvpd)
-- [LV Police Department Logs](http://www.rpg.b-zone.ro/factions/logs/lvpd)
-- [LV Police Department Applications List](http://www.rpg.b-zone.ro/factions/applications/lvpd)
+- [Apply to LV Police Department](https://www.rpg.b-zone.ro/factions/apply/lvpd)
+- [LV Police Department Members](https://www.rpg.b-zone.ro/factions/members/lvpd)
+- [LV Police Department Complaints](https://www.rpg.b-zone.ro/factions/reports/lvpd)
+- [LV Police Department Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/lvpd)
+- [LV Police Department Logs](https://www.rpg.b-zone.ro/factions/logs/lvpd)
+- [LV Police Department Applications List](https://www.rpg.b-zone.ro/factions/applications/lvpd)

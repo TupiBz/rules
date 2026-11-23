@@ -232,9 +232,9 @@ The wither is announced to the faction, and the owner is notified if he is onlin
 
 
 ## Useful Links
-- [Apply to Sons of Anarchy](http://www.rpg.b-zone.ro/factions/apply/soa)
-- [Sons of Anarchy Members](http://www.rpg.b-zone.ro/factions/members/soa)
-- [Sons of Anarchy Complaints](http://www.rpg.b-zone.ro/factions/reports/soa)
-- [Sons of Anarchy Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/soa)
-- [Sons of Anarchy Logs](http://www.rpg.b-zone.ro/factions/logs/soa)
-- [Sons of Anarchy Applications List](http://www.rpg.b-zone.ro/factions/applications/soa)
+- [Apply to Sons of Anarchy](https://www.rpg.b-zone.ro/factions/apply/soa)
+- [Sons of Anarchy Members](https://www.rpg.b-zone.ro/factions/members/soa)
+- [Sons of Anarchy Complaints](https://www.rpg.b-zone.ro/factions/reports/soa)
+- [Sons of Anarchy Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/soa)
+- [Sons of Anarchy Logs](https://www.rpg.b-zone.ro/factions/logs/soa)
+- [Sons of Anarchy Applications List](https://www.rpg.b-zone.ro/factions/applications/soa)

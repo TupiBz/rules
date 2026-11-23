@@ -256,10 +256,10 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in Green Street Bloods](http://www.rpg.b-zone.ro/factions/apply/greenstreet)
-- [Membrii Green Street Bloods](http://www.rpg.b-zone.ro/factions/members/greenstreet)
-- [Reclamatii Green Street Bloods](http://www.rpg.b-zone.ro/factions/reports/greenstreet)
-- [Rapoarte de activitate Green Street Bloods](http://www.rpg.b-zone.ro/factions/factiogreenstreeteports/greenstreet)
-- [Loguri Green Street Bloods](http://www.rpg.b-zone.ro/factions/logs/greenstreet)
-- [Lista cu aplicatii Green Street Bloods](http://www.rpg.b-zone.ro/factions/applications/greenstreet)
-- [Pagina cu Waruri](http://www.rpg.b-zone.ro/wars/)
+- [Aplica in Green Street Bloods](https://www.rpg.b-zone.ro/factions/apply/greenstreet)
+- [Membrii Green Street Bloods](https://www.rpg.b-zone.ro/factions/members/greenstreet)
+- [Reclamatii Green Street Bloods](https://www.rpg.b-zone.ro/factions/reports/greenstreet)
+- [Rapoarte de activitate Green Street Bloods](https://www.rpg.b-zone.ro/factions/factiogreenstreeteports/greenstreet)
+- [Loguri Green Street Bloods](https://www.rpg.b-zone.ro/factions/logs/greenstreet)
+- [Lista cu aplicatii Green Street Bloods](https://www.rpg.b-zone.ro/factions/applications/greenstreet)
+- [Pagina cu Waruri](https://www.rpg.b-zone.ro/wars/)

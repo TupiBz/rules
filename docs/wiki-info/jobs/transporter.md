@@ -93,7 +93,7 @@ icon: material/truck
 ### Burrito
 
 <figure markdown="span">
-  ![Burrito](http://www.rpg.b-zone.ro/public/img/Vehicles/482.png){ width="250" }
+  ![Burrito](https://www.rpg.b-zone.ro/public/img/Vehicles/482.png){ width="250" }
   <figcaption>Burrito</figcaption>
 </figure>
 
@@ -108,7 +108,7 @@ icon: material/truck
 ### Solair
 
 <figure markdown="span">
-  ![Solair](http://www.rpg.b-zone.ro/public/img/Vehicles/458.png){ width="250" }
+  ![Solair](https://www.rpg.b-zone.ro/public/img/Vehicles/458.png){ width="250" }
   <figcaption>Solair</figcaption>
 </figure>
 

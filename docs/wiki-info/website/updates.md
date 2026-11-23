@@ -21,5 +21,5 @@ icon: material/update
 
 ## Legaturi Externe
 
-[**Actualizarile serverului**](http://www.rpg.b-zone.ro/updates/server)<br/>
-[**Actualizarile websiteului**](http://www.rpg.b-zone.ro/updates/website)
+[**Actualizarile serverului**](https://www.rpg.b-zone.ro/updates/server)<br/>
+[**Actualizarile websiteului**](https://www.rpg.b-zone.ro/updates/website)

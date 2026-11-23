@@ -236,9 +236,9 @@ Through this command, those designated with the tester function by the faction l
 
 ## Useful Links
 
-- [Apply to Paramedics](http://www.rpg.b-zone.ro/factions/apply/paramedics)
-- [Paramedics Members](http://www.rpg.b-zone.ro/factions/members/paramedics)
-- [Paramedics Complaints](http://www.rpg.b-zone.ro/factions/reports/paramedics)
-- [Paramedics Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/paramedics)
-- [Paramedics Logs](http://www.rpg.b-zone.ro/factions/logs/paramedics)
-- [Paramedics Applications List](http://www.rpg.b-zone.ro/factions/applications/paramedics)
+- [Apply to Paramedics](https://www.rpg.b-zone.ro/factions/apply/paramedics)
+- [Paramedics Members](https://www.rpg.b-zone.ro/factions/members/paramedics)
+- [Paramedics Complaints](https://www.rpg.b-zone.ro/factions/reports/paramedics)
+- [Paramedics Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/paramedics)
+- [Paramedics Logs](https://www.rpg.b-zone.ro/factions/logs/paramedics)
+- [Paramedics Applications List](https://www.rpg.b-zone.ro/factions/applications/paramedics)

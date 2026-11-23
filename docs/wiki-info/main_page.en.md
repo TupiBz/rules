@@ -21,7 +21,7 @@
 <p style="padding-top: 60px;"><span style="font-weight: bold; font-size: 24px; text-decoration: underline; letter-spacing: 2px;">METHOD II</span><br><span style="font-weight:bold; letter-spacing: 1px;">VIA VIRTUAL DRIVE (.iso)</span></p>
 <details>
 <summary style="font-weight: bold; font-style: italic;">Read more</summary>
-<p style="line-height: 35px;"><b>1.</b> To download the GTA San Andreas game, you need the <a href="http://www.utorrent.com/intl/en/downloads/complete/track/stable/os/windows">µTorrent</a> application.<br>
+<p style="line-height: 35px;"><b>1.</b> To download the GTA San Andreas game, you need the <a href="https://www.utorrent.com/intl/en/downloads/complete/track/stable/os/windows">µTorrent</a> application.<br>
 <b>2.</b> Downloading the .iso image is facilitated by <a href="magnet:?xt=urn:btih:6abb5be16784ee66dd2f1dbd5cb86730464974e0&dn=Grand+Theft+Auto+San+Andreas-HOODLUM+&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Fexodus.desync.com%3A6969">this torrent (magnet) (3.95 GB)</a> that you need to access.<br>
 <b>3.</b> The application µTorrent will start downloading the GTA San Andreas game.<br>
 <b>4.</b> After the game download is complete, you will find a file named <b><i>hlm-gtasa.iso</i></b>. To open the file, there are several solutions, the most efficient being the use of the <a href="http://www.disk-tools.com/download/daemon">Daemon Tools</a> software.<br>

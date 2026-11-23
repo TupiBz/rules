@@ -140,9 +140,9 @@ Through this command, those designated with the tester function by the faction l
 
 ## Useful Links
 
-- [Apply to News Reporters](http://www.rpg.b-zone.ro/factions/apply/nr)
-- [News Reporters Members](http://www.rpg.b-zone.ro/factions/members/nr)
-- [News Reporters Complaints](http://www.rpg.b-zone.ro/factions/reports/nr)
-- [News Reporters Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/nr)
-- [News Reporters Logs](http://www.rpg.b-zone.ro/factions/logs/nr)
-- [News Reporters Applications List](http://www.rpg.b-zone.ro/factions/applications/nr)
+- [Apply to News Reporters](https://www.rpg.b-zone.ro/factions/apply/nr)
+- [News Reporters Members](https://www.rpg.b-zone.ro/factions/members/nr)
+- [News Reporters Complaints](https://www.rpg.b-zone.ro/factions/reports/nr)
+- [News Reporters Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/nr)
+- [News Reporters Logs](https://www.rpg.b-zone.ro/factions/logs/nr)
+- [News Reporters Applications List](https://www.rpg.b-zone.ro/factions/applications/nr)

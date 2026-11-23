@@ -267,6 +267,6 @@ Atunci cand acordati o amenda sunteti obligati sa o postati pe forum in topicul 
 
 ## 12. Reclamatii
 
-<span style="color:var(--pink);">12.1</span> Dovezile din reclamatie trebuie sa fie incarcate pe [imgur.com](http://imgur.com/), [google photos](https://photos.google.com/), [postimages.org](https://postimages.org/), [streamable.com](https://streamable.com/) sau pe [Youtube](https://youtube.com/upload). Daca dovezile nu sunt incarcate pe aceste platforme, liderul nu le va accesa. Liderul nu isi pericliteaza datele PC-ului.
+<span style="color:var(--pink);">12.1</span> Dovezile din reclamatie trebuie sa fie incarcate pe [imgur.com](https://imgur.com/), [google photos](https://photos.google.com/), [postimages.org](https://postimages.org/), [streamable.com](https://streamable.com/) sau pe [Youtube](https://youtube.com/upload). Daca dovezile nu sunt incarcate pe aceste platforme, liderul nu le va accesa. Liderul nu isi pericliteaza datele PC-ului.
 
 <span style="color:var(--pink);">12.2</span> Este strict interzis sa reclamati aiurea (sa deschideti PM-uri) unui coleg de factiune sau din alta companie de taxi cu scopul de a-l incurca, de a-i baga bete in roate, situatia in prealabil neafectandu-va in mod direct (nerespectarea acestei reguli este sanctionabila in functie de gravitatea situatiei, <span style="color:red;">sanctiune: Avertisment Verbal</span> <span style="color:var(--pink);">si ignorarea PM-urilor</span> la prima abatere, ori <span style="color:red;">Faction Warn</span> sau <span style="color:red;">Demitere</span>, daca se repeta).

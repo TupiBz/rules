@@ -259,10 +259,10 @@ Through this command those who are designated with the function of tester by the
 
 ## Useful Links
 
-- [Apply to Southern Pimps](http://www.rpg.b-zone.ro/factions/apply/southernpimps)
-- [Members Southern Pimps](http://www.rpg.b-zone.ro/factions/members/southernpimps)
-- [Complaints Southern Pimps](http://www.rpg.b-zone.ro/factions/reports/southernpimps)
-- [Activity Reports Southern Pimps](http://www.rpg.b-zone.ro/factions/factiosouthernpimpseports/southernpimps)
-- [Logs Southern Pimps](http://www.rpg.b-zone.ro/factions/logs/southernpimps)
-- [Applications List Southern Pimps](http://www.rpg.b-zone.ro/factions/applications/southernpimps)
-- [Wars Page](http://www.rpg.b-zone.ro/wars/)
+- [Apply to Southern Pimps](https://www.rpg.b-zone.ro/factions/apply/southernpimps)
+- [Members Southern Pimps](https://www.rpg.b-zone.ro/factions/members/southernpimps)
+- [Complaints Southern Pimps](https://www.rpg.b-zone.ro/factions/reports/southernpimps)
+- [Activity Reports Southern Pimps](https://www.rpg.b-zone.ro/factions/factiosouthernpimpseports/southernpimps)
+- [Logs Southern Pimps](https://www.rpg.b-zone.ro/factions/logs/southernpimps)
+- [Applications List Southern Pimps](https://www.rpg.b-zone.ro/factions/applications/southernpimps)
+- [Wars Page](https://www.rpg.b-zone.ro/wars/)

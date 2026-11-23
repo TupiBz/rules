@@ -529,7 +529,7 @@ During the war, every 5 minutes a bonus box will spawn randomly on the turf (*im
 
 *Note: Using the /ram command to enter a clan HQ is restricted by the regulations of the two types of factions.*
 
-*Note: Clan HQ interiors can be found [here](http://weedarr.wikidot.com/interior).*
+*Note: Clan HQ interiors can be found [here](https://weedarr.wikidot.com/interior).*
 
 ### Clan Inactivity
 Once a clan is considered inactive, its HQ is taken away so it can be taken by another more active clan.

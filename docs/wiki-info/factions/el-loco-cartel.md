@@ -238,10 +238,10 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in El Loco Cartel](http://www.rpg.b-zone.ro/factions/apply/elloco)
-- [Membrii El Loco Cartel](http://www.rpg.b-zone.ro/factions/members/elloco)
-- [Reclamatii El Loco Cartel](http://www.rpg.b-zone.ro/factions/reports/elloco)
-- [Rapoarte de activitate El Loco Cartel](http://www.rpg.b-zone.ro/factions/factioellocoeports/elloco)
-- [Loguri El Loco Cartel](http://www.rpg.b-zone.ro/factions/logs/elloco)
-- [Lista cu aplicatii El Loco Cartel](http://www.rpg.b-zone.ro/factions/applications/elloco)
-- [Pagina cu Waruri](http://www.rpg.b-zone.ro/wars/)
+- [Aplica in El Loco Cartel](https://www.rpg.b-zone.ro/factions/apply/elloco)
+- [Membrii El Loco Cartel](https://www.rpg.b-zone.ro/factions/members/elloco)
+- [Reclamatii El Loco Cartel](https://www.rpg.b-zone.ro/factions/reports/elloco)
+- [Rapoarte de activitate El Loco Cartel](https://www.rpg.b-zone.ro/factions/factioellocoeports/elloco)
+- [Loguri El Loco Cartel](https://www.rpg.b-zone.ro/factions/logs/elloco)
+- [Lista cu aplicatii El Loco Cartel](https://www.rpg.b-zone.ro/factions/applications/elloco)
+- [Pagina cu Waruri](https://www.rpg.b-zone.ro/wars/)

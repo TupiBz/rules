@@ -6,7 +6,7 @@ icon: material/gavel
 
 Below you can find links to the Ban list:
 
-* [RPG.B-ZONE.RO](http://www.rpg.b-zone.ro/bans/viewall)
+* [RPG.B-ZONE.RO](https://www.rpg.b-zone.ro/bans/viewall)
 
 If an account has been banned or still is, it will definitely appear in the ban list. The information is presented in the form of a table, each line representing a sanction. The table is structured as follows:
 
@@ -22,4 +22,4 @@ If an account has been banned or still is, it will definitely appear in the ban 
 * **Duration**: This is the expiration date of the ban. If the ban is permanent, the word "Permanent" will be displayed.
 * **Reason**: This column contains the reason for sanctioning.
 
-Players who believe they have been sanctioned unfairly can request a re-evaluation of the sanction: [Unban Requests](http://www.rpg.b-zone.ro/players/unbanRequests)
+Players who believe they have been sanctioned unfairly can request a re-evaluation of the sanction: [Unban Requests](https://www.rpg.b-zone.ro/players/unbanRequests)

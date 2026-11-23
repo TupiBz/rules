@@ -256,10 +256,10 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in Avispa Rifa](http://www.rpg.b-zone.ro/factions/apply/avispa)
-- [Membrii Avispa Rifa](http://www.rpg.b-zone.ro/factions/members/avispa)
-- [Reclamatii Avispa Rifa](http://www.rpg.b-zone.ro/factions/reports/avispa)
-- [Rapoarte de activitate Avispa Rifa](http://www.rpg.b-zone.ro/factions/factionReports/avispa)
-- [Loguri Avispa Rifa](http://www.rpg.b-zone.ro/factions/logs/avispa)
-- [Lista cu aplicatii Avispa Rifa](http://www.rpg.b-zone.ro/factions/applications/avispa)
-- [Pagina cu Waruri](http://www.rpg.b-zone.ro/wars/)
+- [Aplica in Avispa Rifa](https://www.rpg.b-zone.ro/factions/apply/avispa)
+- [Membrii Avispa Rifa](https://www.rpg.b-zone.ro/factions/members/avispa)
+- [Reclamatii Avispa Rifa](https://www.rpg.b-zone.ro/factions/reports/avispa)
+- [Rapoarte de activitate Avispa Rifa](https://www.rpg.b-zone.ro/factions/factionReports/avispa)
+- [Loguri Avispa Rifa](https://www.rpg.b-zone.ro/factions/logs/avispa)
+- [Lista cu aplicatii Avispa Rifa](https://www.rpg.b-zone.ro/factions/applications/avispa)
+- [Pagina cu Waruri](https://www.rpg.b-zone.ro/wars/)

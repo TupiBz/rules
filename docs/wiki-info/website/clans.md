@@ -36,7 +36,7 @@ Aceasta pagina va afiseaza un tabel cu toate clanurile de pe server in care se p
 
 Fiecare detinator de clan dispune de un anumit panou de control pe website, similar cu cel al liderilor de factiuni de unde acesta poate sa invite, sa dea afara membrii sau sa ofere avertizari in clan si ranguri.
 
-[**Clanuri** RPG](http://www.rpg.b-zone.ro/clans)
+[**Clanuri** RPG](https://www.rpg.b-zone.ro/clans)
 
 ### Cum aplici?
 

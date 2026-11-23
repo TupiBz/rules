@@ -9,7 +9,7 @@ icon: material/chart-bar
 Pagina principala a statisticilor este reprezentata de topul jucatorilor. Topul este actualizat in functie de nivelul tuturor jucatorilor, fiind afisat intr-un tabel paginat.
 De asemenea in sub-pagini se pot gasi diferite statistici despre server ca si afacerile & casele de pe server, lista ban-urilor date etc.
 
-[**Statistici** RPG](http://www.rpg.b-zone.ro/stats)
+[**Statistici** RPG](https://www.rpg.b-zone.ro/stats)
 
 ## Top Achievements
 

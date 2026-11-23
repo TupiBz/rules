@@ -8,7 +8,7 @@ icon: material/shield-account
 
 Factiunile sunt grupari speciale din care pot face parte jucatorii serverului. Daca nu doriti sa fiti niste simplii civili, va puteti integra intr-o factiune. Coreland factiunile cu viata reala, ele reprezinta intr-o oarecare masura, un job stabil.
 
-[**Factiuni** RPG](http://www.rpg.b-zone.ro/factions)
+[**Factiuni** RPG](https://www.rpg.b-zone.ro/factions)
 
 Pagina detine o lista cu informatii structurate in mai multe tabele, fiecare tabel cuprinzand:
 

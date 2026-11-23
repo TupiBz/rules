@@ -259,10 +259,10 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in Southern Pimps](http://www.rpg.b-zone.ro/factions/apply/southernpimps)
-- [Membrii Southern Pimps](http://www.rpg.b-zone.ro/factions/members/southernpimps)
-- [Reclamatii Southern Pimps](http://www.rpg.b-zone.ro/factions/reports/southernpimps)
-- [Rapoarte de activitate Southern Pimps](http://www.rpg.b-zone.ro/factions/factiosouthernpimpseports/southernpimps)
-- [Loguri Southern Pimps](http://www.rpg.b-zone.ro/factions/logs/southernpimps)
-- [Lista cu aplicatii Southern Pimps](http://www.rpg.b-zone.ro/factions/applications/southernpimps)
-- [Pagina cu Waruri](http://www.rpg.b-zone.ro/wars/)
+- [Aplica in Southern Pimps](https://www.rpg.b-zone.ro/factions/apply/southernpimps)
+- [Membrii Southern Pimps](https://www.rpg.b-zone.ro/factions/members/southernpimps)
+- [Reclamatii Southern Pimps](https://www.rpg.b-zone.ro/factions/reports/southernpimps)
+- [Rapoarte de activitate Southern Pimps](https://www.rpg.b-zone.ro/factions/factiosouthernpimpseports/southernpimps)
+- [Loguri Southern Pimps](https://www.rpg.b-zone.ro/factions/logs/southernpimps)
+- [Lista cu aplicatii Southern Pimps](https://www.rpg.b-zone.ro/factions/applications/southernpimps)
+- [Pagina cu Waruri](https://www.rpg.b-zone.ro/wars/)

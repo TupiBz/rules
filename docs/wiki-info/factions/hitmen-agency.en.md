@@ -189,9 +189,9 @@ The agent does not receive waiting time in the following situations handled by t
 
 ## Useful Links
 
-- [Apply to Hitmen Agency](http://www.rpg.b-zone.ro/factions/apply/hitmen)
-- [Hitmen Agency Members](http://www.rpg.b-zone.ro/factions/members/hitmen)
-- [Hitmen Agency Complaints](http://www.rpg.b-zone.ro/factions/reports/hitmen)
-- [Hitmen Agency Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/hitmen)
-- [Hitmen Agency Logs](http://www.rpg.b-zone.ro/factions/logs/hitmen)
-- [Hitmen Agency Applications List](http://www.rpg.b-zone.ro/factions/applications/hitmen)
+- [Apply to Hitmen Agency](https://www.rpg.b-zone.ro/factions/apply/hitmen)
+- [Hitmen Agency Members](https://www.rpg.b-zone.ro/factions/members/hitmen)
+- [Hitmen Agency Complaints](https://www.rpg.b-zone.ro/factions/reports/hitmen)
+- [Hitmen Agency Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/hitmen)
+- [Hitmen Agency Logs](https://www.rpg.b-zone.ro/factions/logs/hitmen)
+- [Hitmen Agency Applications List](https://www.rpg.b-zone.ro/factions/applications/hitmen)

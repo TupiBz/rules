@@ -337,9 +337,9 @@ Through this command those who are designated with the tester function by the fa
 
 ## Useful Links
 
-- [Apply to National Guard](http://www.rpg.b-zone.ro/factions/apply/ng)
-- [National Guard Members](http://www.rpg.b-zone.ro/factions/members/ng)
-- [National Guard Complaints](http://www.rpg.b-zone.ro/factions/reports/ng)
-- [National Guard Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/ng)
-- [National Guard Logs](http://www.rpg.b-zone.ro/factions/logs/ng)
-- [National Guard Applications List](http://www.rpg.b-zone.ro/factions/applications/ng)
+- [Apply to National Guard](https://www.rpg.b-zone.ro/factions/apply/ng)
+- [National Guard Members](https://www.rpg.b-zone.ro/factions/members/ng)
+- [National Guard Complaints](https://www.rpg.b-zone.ro/factions/reports/ng)
+- [National Guard Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/ng)
+- [National Guard Logs](https://www.rpg.b-zone.ro/factions/logs/ng)
+- [National Guard Applications List](https://www.rpg.b-zone.ro/factions/applications/ng)

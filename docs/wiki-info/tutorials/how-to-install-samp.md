@@ -15,7 +15,7 @@ Pentru a putea juca pe serverul de SA:MP al B-Zone, aveti nevoie de 2 elemente:
 # Descarca GTA San Andreas
 
 ## Descarcarea si instalarea jocului folosind o unitate virtuala (.iso)
-1. Pentru a putea descarca jocul GTA San Andreas, aveti nevoie de aplicatia [µTorrent](http://www.utorrent.com/intl/en/downloads/complete/track/stable/os/windows).
+1. Pentru a putea descarca jocul GTA San Andreas, aveti nevoie de aplicatia [µTorrent](https://www.utorrent.com/intl/en/downloads/complete/track/stable/os/windows).
 2. Descarcarea imaginii iso este facilitata de [acest torrent (magnet) (3.95 GB)](magnet:?xt=urn:btih:6abb5be16784ee66dd2f1dbd5cb86730464974e0&dn=Grand+Theft+Auto+San+Andreas-HOODLUM+&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Fexodus.desync.com%3A6969) pe care trebuie sa il accesati.
 3. Aplicatia µTorrent va incepe descarcarea jocului GTA San Andreas.
 4. Dupa finalizarea descarcarii jocului, veti gasi un fisier denumit ***hlm-gtasa.iso***. Pentru a deschide fisierul respectiv, exista mai multe solutii, cea mai eficienta fiind folosirea software-ului [Daemon Tools](http://www.disk-tools.com/download/daemon).

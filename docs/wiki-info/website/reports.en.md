@@ -38,4 +38,4 @@ The website will redirect you to a form similar to that of reports to administra
 
 ## External links
 
-[RPG server reports list](http://www.rpg.b-zone.ro/players/reports)
+[RPG server reports list](https://www.rpg.b-zone.ro/players/reports)

@@ -39,7 +39,7 @@ At clan level 7, you will automatically receive 1 Free Clan HQ Interior with whi
 
 Depending on the clan level, you can only select certain available interiors.
 
-If you want images of certain interiors, you can access [this link](http://weedarr.wikidot.com/interior).
+If you want images of certain interiors, you can access [this link](https://weedarr.wikidot.com/interior).
 
 Using the **/claninfo** command you will be able to see how many Clan HQ Interiors you have available.
 

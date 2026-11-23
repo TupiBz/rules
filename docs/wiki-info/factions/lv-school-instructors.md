@@ -183,9 +183,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi Utile
 
-- [Aplica in School Instructors LV](http://www.rpg.b-zone.ro/factions/apply/lvinstructors)
-- [Membrii School Instructors LV](http://www.rpg.b-zone.ro/factions/members/lvinstructors)
-- [Reclamatii School Instructors LV](http://www.rpg.b-zone.ro/factions/reports/lvinstructors)
-- [Rapoarte de activitate School Instructors LV](http://www.rpg.b-zone.ro/factions/factionReports/lvinstructors)
-- [Loguri School Instructors LV](http://www.rpg.b-zone.ro/factions/logs/lvinstructors)
-- [Lista cu aplicatii School Instructors LV](http://www.rpg.b-zone.ro/factions/applications/lvinstructors)
+- [Aplica in School Instructors LV](https://www.rpg.b-zone.ro/factions/apply/lvinstructors)
+- [Membrii School Instructors LV](https://www.rpg.b-zone.ro/factions/members/lvinstructors)
+- [Reclamatii School Instructors LV](https://www.rpg.b-zone.ro/factions/reports/lvinstructors)
+- [Rapoarte de activitate School Instructors LV](https://www.rpg.b-zone.ro/factions/factionReports/lvinstructors)
+- [Loguri School Instructors LV](https://www.rpg.b-zone.ro/factions/logs/lvinstructors)
+- [Lista cu aplicatii School Instructors LV](https://www.rpg.b-zone.ro/factions/applications/lvinstructors)

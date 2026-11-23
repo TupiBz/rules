@@ -36,7 +36,7 @@ This page displays a table with all clans on the server which presents the follo
 
 Each clan owner has a certain control panel on the website, similar to that of faction leaders, from where they can invite, kick out members or give clan warnings and ranks.
 
-[**Clans** RPG](http://www.rpg.b-zone.ro/clans)
+[**Clans** RPG](https://www.rpg.b-zone.ro/clans)
 
 ### How to apply?
 

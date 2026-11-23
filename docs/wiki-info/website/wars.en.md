@@ -11,7 +11,7 @@ icon: material/sword-cross
 
 The wars page is especially dedicated to the RPG server's mobsters. It includes several sub-categories located on the left side of the website:
 
-[**Wars** RPG](http://www.rpg.b-zone.ro/wars)
+[**Wars** RPG](https://www.rpg.b-zone.ro/wars)
 
 ## Turfs
 

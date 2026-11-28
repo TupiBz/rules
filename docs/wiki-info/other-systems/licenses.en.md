@@ -93,78 +93,78 @@ The price of all licenses is automatically set by the server depending on the pl
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Pilot License: </p>
 
 * **Level 1-9:**
-    * You pay $450 at the beginning of the lesson.
-    * You pay $450 when accepting the license.
-    * You need $900 in total for the license.
+    * You pay $675 at the beginning of the lesson.
+    * You pay $675 when accepting the license.
+    * You need $1,350 in total for the license.
 * **Level 10-49:**
-    * You pay $900 at the beginning of the lesson.
-    * You pay $900 when accepting the license.
-    * You need $1.800 in total for the license.
+    * You pay $1,350 at the beginning of the lesson.
+    * You pay $1,350 when accepting the license.
+    * You need $2,700 in total for the license.
 * **Level 50+:**
-    * You pay $3.600 when accepting the license.
+    * You pay $3,600 when accepting the license.
 
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Sailing License: </p>
 
 * **Level 1-9:**
-    * You pay $425 at the beginning of the lesson.
-    * You pay $425 when accepting the license.
-    * You need $850 in total for the license.
+    * You pay $638 at the beginning of the lesson.
+    * You pay $638 when accepting the license.
+    * You need $1,275 in total for the license.
 * **Level 10-49:**
-    * You pay $850 at the beginning of the lesson.
-    * You pay $850 when accepting the license.
-    * You need $1.700 in total for the license.
+    * You pay $1,275 at the beginning of the lesson.
+    * You pay $1,275 when accepting the license.
+    * You need $2,550 in total for the license.
 * **Level 50+:**
-    * You pay $3.400 when accepting the license.
+    * You pay $3,400 when accepting the license.
 
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Fishing License: </p>
 
 * **Level 1-9:**
-    * You pay $125 at the beginning of the lesson.
-    * You pay $125 when accepting the license.
-    * You need $250 in total for the license.
+    * You pay $188 at the beginning of the lesson.
+    * You pay $188 when accepting the license.
+    * You need $375 in total for the license.
 * **Level 10-49:**
-    * You pay $250 at the beginning of the lesson.
-    * You pay $250 when accepting the license.
-    * You need $300 in total for the license.
+    * You pay $375 at the beginning of the lesson.
+    * You pay $375 when accepting the license.
+    * You need $750 in total for the license.
 * **Level 50+:**
-    * You pay $1.000 when accepting the license.
+    * You pay $1,000 when accepting the license.
 
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Weapon License: </p>
 
 * **Level 5-9:**
-    * You pay $500 at the beginning of the lesson.
-    * You pay $500 when accepting the license.
-    * You need $1.000 in total for the license.
+    * You pay $750 at the beginning of the lesson.
+    * You pay $750 when accepting the license.
+    * You need $1,500 in total for the license.
 * **Level 10-49:**
-    * You pay $1.000 at the beginning of the lesson.
-    * You pay $1.000 when accepting the license.
-    * You need $2.000 in total for the license.
+    * You pay $1,500 at the beginning of the lesson.
+    * You pay $1,500 when accepting the license.
+    * You need $3.000 in total for the license.
 * **Level 50+:**
-    * You pay $4.000 when accepting the license.
+    * You pay $4,000 when accepting the license.
 
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Materials License: </p>
 
 * **Level 1-9:**
-    * You pay $400 at the beginning of the lesson.
-    * You pay $400 when accepting the license.
-    * You need $800 in total for the license.
+    * You pay $600 at the beginning of the lesson.
+    * You pay $600 when accepting the license.
+    * You need $1,200 in total for the license.
 * **Level 10-49:**
-    * You pay $800 at the beginning of the lesson.
-    * You pay $800 when accepting the license.
-    * You need $1.600 in total for the license.
+    * You pay $1,200 at the beginning of the lesson.
+    * You pay $1,200 when accepting the license.
+    * You need $2,400 in total for the license.
 * **Level 50+:**
-    * You pay $3.200 when accepting the license.
+    * You pay $3,200 when accepting the license.
 
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Hunter License: </p>
 
 * **Level 5-9:**
     * You pay $975 at the beginning of the lesson.
     * You pay $975 when accepting the license.
-    * You need $1.950 in total for the license.
+    * You need $1,950 in total for the license.
 * **Level 10-49:**
-    * You pay $1.950 at the beginning of the lesson.
-    * You pay $1.950 when accepting the license.
-    * You need $3.900 in total for the license.
+    * You pay $1,950 at the beginning of the lesson.
+    * You pay $1,950 when accepting the license.
+    * You need $3,900 in total for the license.
 * **Level 50+:**
     * You pay $5,200 when accepting the license.
 

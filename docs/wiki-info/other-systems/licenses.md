@@ -97,26 +97,26 @@ Pretul tuturor licentelor este stabilit in mod automat de catre server in functi
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Licenta de Pilot: </p>
 
 * **Nivel 1-9:**
-    * Se plateste $450 la inceputul lectiei.
-    * Se plateste $450 la acceptarea licentei.
-    * Aveti nevoie de $900 in total pentru licenta.
+    * Se plateste $675 la inceputul lectiei.
+    * Se plateste $675 la acceptarea licentei.
+    * Aveti nevoie de $1,350 in total pentru licenta.
 * **Nivel 10-49:**
-    * Se plateste $900 la inceputul lectiei.
-    * Se plateste $900 la acceptarea licentei.
-    * Aveti nevoie de $1.800 in total pentru licenta.
+    * Se plateste $1,350 la inceputul lectiei.
+    * Se plateste $1,350 la acceptarea licentei.
+    * Aveti nevoie de $2,700 in total pentru licenta.
 * **Nivel 50+:**
-    * Se plateste $3.600 la acceptarea directa a licentei.
+    * Se plateste $3,600 la acceptarea directa a licentei.
 
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Licenta de Navigatie: </p>
 
 * **Nivel 1-9:**
-    * Se plateste $425 la inceputul lectiei.
-    * Se plateste $425 la acceptarea licentei.
-    * Aveti nevoie de $850 in total pentru licenta.
+    * Se plateste $638 la inceputul lectiei.
+    * Se plateste $638 la acceptarea licentei.
+    * Aveti nevoie de $1,275 in total pentru licenta.
 * **Nivel 10-49:**
-    * Se plateste $850 la inceputul lectiei.
-    * Se plateste $850 la acceptarea licentei.
-    * Aveti nevoie de $1.700 in total pentru licenta.
+    * Se plateste $1,275 la inceputul lectiei.
+    * Se plateste $1,275 la acceptarea licentei.
+    * Aveti nevoie de $2,550 in total pentru licenta.
 * **Nivel 50+:**
     * Se plateste $3.400 la acceptarea directa a licentei.
 
@@ -124,43 +124,43 @@ Pretul tuturor licentelor este stabilit in mod automat de catre server in functi
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Licenta de Pescar: </p>
 
 * **Nivel 1-9:**
-    * Se plateste $125 la inceputul lectiei.
-    * Se plateste $125 la acceptarea licentei.
-    * Aveti nevoie de $250 in total pentru licenta.
+    * Se plateste $188 la inceputul lectiei.
+    * Se plateste $188 la acceptarea licentei.
+    * Aveti nevoie de $375 in total pentru licenta.
 * **Nivel 10-49:**
-    * Se plateste $250 la inceputul lectiei.
-    * Se plateste $250 la acceptarea licentei.
-    * Aveti nevoie de $300 in total pentru licenta.
+    * Se plateste $375 la inceputul lectiei.
+    * Se plateste $375 la acceptarea licentei.
+    * Aveti nevoie de $750 in total pentru licenta.
 * **Nivel 50+:**
-    * Se plateste $1.000 la acceptarea directa a licentei.
+    * Se plateste $1,000 la acceptarea directa a licentei.
 
 
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Licenta de Port-Arma: </p>
 
 * **Nivel 5-9:**
-    * Se plateste $500 la inceputul lectiei.
-    * Se plateste $500 la acceptarea licentei.
-    * Aveti nevoie de $1.000 in total pentru licenta.
+    * Se plateste $750 la inceputul lectiei.
+    * Se plateste $750 la acceptarea licentei.
+    * Aveti nevoie de $1,500 in total pentru licenta.
 * **Nivel 10-49:**
-    * Se plateste $1.000 la inceputul lectiei.
-    * Se plateste $1.000 la acceptarea licentei.
-    * Aveti nevoie de $2.000 in total pentru licenta.
+    * Se plateste $1,500 la inceputul lectiei.
+    * Se plateste $1,500 la acceptarea licentei.
+    * Aveti nevoie de $3,000 in total pentru licenta.
 * **Nivel 50+:**
-    * Se plateste $4.000 la acceptarea directa a licentei.
+    * Se plateste $4,000 la acceptarea directa a licentei.
 
 
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Licenta de Materiale: </p>
 
 * **Nivel 1-9:**
-    * Se plateste $400 la inceputul lectiei.
-    * Se plateste $400 la acceptarea licentei.
-    * Aveti nevoie de $800 in total pentru licenta.
+    * Se plateste $600 la inceputul lectiei.
+    * Se plateste $600 la acceptarea licentei.
+    * Aveti nevoie de $1,200 in total pentru licenta.
 * **Nivel 10-49:**
-    * Se plateste $800 la inceputul lectiei.
-    * Se plateste $800 la acceptarea licentei.
-    * Aveti nevoie de $1.600 in total pentru licenta.
+    * Se plateste $1,200 la inceputul lectiei.
+    * Se plateste $1,200 la acceptarea licentei.
+    * Aveti nevoie de $2.400 in total pentru licenta.
 * **Nivel 50+:**
-    * Se plateste $3.200 la acceptarea directa a licentei.
+    * Se plateste $3,200 la acceptarea directa a licentei.
 
 <p style="color:rgb(147, 10, 10); font-weight: bold;">Licenta de Vanatoare: </p>
 

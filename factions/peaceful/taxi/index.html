@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../../images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -8555,13 +8555,9 @@
 <li>pentru Lider/sublider: scrie / sterge mesajul zilei.</li>
 </ul>
 </li>
-<li><span style="color:var(--pink);">[/fdeposit &lt; suma &gt;]</span> - depui o suma de bani in seiful factiunii.</li>
-<li><span style="color:var(--pink);">[/fputmaterials &lt; cantitate &gt;]</span> - depui o cantitate de materiale in seiful factiunii.</li>
-<li><span style="color:var(--pink);">[/fgetmaterials &lt; cantitate &gt;]</span> - extragi o cantitate de materiale din seiful factiunii.</li>
-<li><span style="color:var(--pink);">[/fputdrugs &lt; cantitate &gt;]</span> - depui o cantitate de droguri in seiful factiunii.</li>
-<li><span style="color:var(--pink);">[/fgetdrugs &lt; cantitate &gt;]</span> - extragi o cantitate de droguri din seiful factiunii.</li>
-<li><span style="color:var(--pink);">[/fwithdrawpower &lt; 1-6 &gt;]</span> - aceasta comanda permite membrilor de anumite rank-uri sa extraga bani din seiful factiunii.</li>
-<li><span style="color:var(--pink);">[/fwithdraw &lt; suma &gt;]</span> - extragi o suma de bani din seiful factiunii ca Lider/sublider.</li>
+<li><span style="color:var(--pink);">[/fdeposit &lt; money/materials/drugs &gt; &lt; cantitate &gt;]</span> - depui bani, materiale sau droguri in seiful factiunii.</li>
+<li><span style="color:var(--pink);">[/fwithdrawpower &lt; money/drugs/materials &gt; &lt; 1-6 &gt;]</span> - aceasta comanda permite membrilor de anumite rank-uri sa extraga bani, droguri sau materiale din seiful factiunii.</li>
+<li><span style="color:var(--pink);">[/fwithdraw &lt; money/materials/drugs &gt; &lt; cantitate &gt;]</span> - extragi bani, materiale sau droguri din seiful factiunii (rank stabilit de lider), in limita ta zilnica.</li>
 <li><span style="color:var(--pink);">[/vehrank]</span> - setezi rankul vehiculelor factiunii. Se poate folosi numai in interiorul HQ-ului ca Lider/sublider.</li>
 <li><span style="color:var(--pink);">[/testers]</span> - vezi testerii online / la datorie ca Lider/sublider.</li>
 <li><span style="color:var(--pink);">[/tduty]</span> - devii la datorie ca tester de la rank 4.</li>
@@ -8727,7 +8723,7 @@
 <p><span style="color:var(--pink);">11.1</span> Aveti voie sa dati rob oricand doriti, cu conditia de a fi prezenti la sedinta sau activitate (<span style="color:red;">sanctiune: Faction Warn</span>).</p>
 <p><span style="color:var(--pink);">11.2</span> Este permis sa detineti/folositi droguri doar atunci cand nu va aflati la datorie, fiind sanctionati de politisti daca este cazul (<span style="color:red;">sanctiune: Avertisment Verbal</span>).</p>
 <h2 id="12-reclamatii">12. Reclamatii<a class="headerlink" href="#12-reclamatii" title="Permanent link">&para;</a></h2>
-<p><span style="color:var(--pink);">12.1</span> Dovezile din reclamatie trebuie sa fie incarcate pe <a href="http://imgur.com/">imgur.com</a>, <a href="https://photos.google.com/">google photos</a>, <a href="https://postimages.org/">postimages.org</a>, <a href="https://streamable.com/">streamable.com</a> sau pe <a href="https://youtube.com/upload">Youtube</a>. Daca dovezile nu sunt incarcate pe aceste platforme, liderul nu le va accesa. Liderul nu isi pericliteaza datele PC-ului.</p>
+<p><span style="color:var(--pink);">12.1</span> Dovezile din reclamatie trebuie sa fie incarcate pe <a href="https://imgur.com/">imgur.com</a>, <a href="https://photos.google.com/">google photos</a>, <a href="https://postimages.org/">postimages.org</a>, <a href="https://streamable.com/">streamable.com</a> sau pe <a href="https://youtube.com/upload">Youtube</a>. Daca dovezile nu sunt incarcate pe aceste platforme, liderul nu le va accesa. Liderul nu isi pericliteaza datele PC-ului.</p>
 <p><span style="color:var(--pink);">12.2</span> Este strict interzis sa reclamati aiurea (sa deschideti PM-uri) unui coleg de factiune sau din alta companie de taxi cu scopul de a-l incurca, de a-i baga bete in roate, situatia in prealabil neafectandu-va in mod direct (nerespectarea acestei reguli este sanctionabila in functie de gravitatea situatiei, <span style="color:red;">sanctiune: Avertisment Verbal</span> <span style="color:var(--pink);">si ignorarea PM-urilor</span> la prima abatere, ori <span style="color:red;">Faction Warn</span> sau <span style="color:red;">Demitere</span>, daca se repeta).</p>
 
 
@@ -8751,7 +8747,7 @@
     <span class="md-icon" title="Ultima actualizare">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="15 august 2026 11:42:29 UTC">15 august 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="23 noiembrie 2026 08:19:14 UTC">23 noiembrie 2026</span>
   </span>
 
     

@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../../../images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -4189,10 +4189,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#fput-fget" class="md-nav__link">
+  <a href="#fdeposit-fwithdraw" class="md-nav__link">
     <span class="md-ellipsis">
       
-        /fput &amp; /fget
+        /fdeposit &amp; /fwithdraw
       
     </span>
   </a>
@@ -9152,10 +9152,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#fput-fget" class="md-nav__link">
+  <a href="#fdeposit-fwithdraw" class="md-nav__link">
     <span class="md-ellipsis">
       
-        /fput &amp; /fget
+        /fdeposit &amp; /fwithdraw
       
     </span>
   </a>
@@ -9412,11 +9412,16 @@ Over time, they developed their gang, recruiting new gangsters for future battle
 <em>Note: The command is available for LSPD, SFPD, LVPD, FBI and National Guard.</em></p>
 <h3 id="tie-untie">/tie &amp; /untie<a class="headerlink" href="#tie-untie" title="Permanent link">&para;</a></h3>
 <p>Any mafioso with rank 3 or higher has the right to use these two commands. They do nothing but kidnap, respectively release a player, the victim being unable to move.</p>
-<h3 id="fput-fget">/fput &amp; /fget<a class="headerlink" href="#fput-fget" title="Permanent link">&para;</a></h3>
-<p>The /fput and /fget commands use one of the following parameters:</p>
-<p>*materials
-*drugs</p>
-<p>To deposit materials or drugs the /fput command is used, and to take them the /fget command is used.</p>
+<h3 id="fdeposit-fwithdraw">/fdeposit &amp; /fwithdraw<a class="headerlink" href="#fdeposit-fwithdraw" title="Permanent link">&para;</a></h3>
+<p>The /fdeposit and /fwithdraw commands use one of the following parameters:</p>
+<ul>
+<li>money</li>
+<li>materials</li>
+<li>drugs</li>
+</ul>
+<p>To deposit money, materials or drugs use the /fdeposit command, and to take them use the /fwithdraw command.</p>
+<p><em>Example: /fdeposit materials 5000 and /fwithdraw drugs 100</em></p>
+<p>The leader has no daily limit. Other members can take at most $250,000, 200,000 materials and 400 grams of drugs per day, and the leader can change these limits for each member from /members, under Daily withdrawal limits.</p>
 <h3 id="stealers">/stealers<a class="headerlink" href="#stealers" title="Permanent link">&para;</a></h3>
 <p>The command displays a list of information about all thieves of faction vehicles, active at that moment.</p>
 <h3 id="ftalkpower">/ftalkpower<a class="headerlink" href="#ftalkpower" title="Permanent link">&para;</a></h3>
@@ -9427,13 +9432,13 @@ Over time, they developed their gang, recruiting new gangsters for future battle
 <p>Through this command those who are designated with the function of tester by the faction Leader can put themselves on duty to be able to perform faction entry tests.</p>
 <h2 id="useful-links">Useful Links<a class="headerlink" href="#useful-links" title="Permanent link">&para;</a></h2>
 <ul>
-<li><a href="http://www.rpg.b-zone.ro/factions/apply/69pier">Apply to 69 Pier Mobs</a></li>
-<li><a href="http://www.rpg.b-zone.ro/factions/members/69pier">Members 69 Pier Mobs</a></li>
-<li><a href="http://www.rpg.b-zone.ro/factions/reports/69pier">Complaints 69 Pier Mobs</a></li>
-<li><a href="http://www.rpg.b-zone.ro/factions/factio69piereports/69pier">Activity Reports 69 Pier Mobs</a></li>
-<li><a href="http://www.rpg.b-zone.ro/factions/logs/69pier">Logs 69 Pier Mobs</a></li>
-<li><a href="http://www.rpg.b-zone.ro/factions/applications/69pier">Applications List 69 Pier Mobs</a></li>
-<li><a href="http://www.rpg.b-zone.ro/wars/">Wars Page</a></li>
+<li><a href="https://www.rpg.b-zone.ro/factions/apply/69pier">Apply to 69 Pier Mobs</a></li>
+<li><a href="https://www.rpg.b-zone.ro/factions/members/69pier">Members 69 Pier Mobs</a></li>
+<li><a href="https://www.rpg.b-zone.ro/factions/reports/69pier">Complaints 69 Pier Mobs</a></li>
+<li><a href="https://www.rpg.b-zone.ro/factions/factio69piereports/69pier">Activity Reports 69 Pier Mobs</a></li>
+<li><a href="https://www.rpg.b-zone.ro/factions/logs/69pier">Logs 69 Pier Mobs</a></li>
+<li><a href="https://www.rpg.b-zone.ro/factions/applications/69pier">Applications List 69 Pier Mobs</a></li>
+<li><a href="https://www.rpg.b-zone.ro/wars/">Wars Page</a></li>
 </ul>
 
 
@@ -9457,7 +9462,7 @@ Over time, they developed their gang, recruiting new gangsters for future battle
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="February 2, 2026 12:49:19 UTC">February 2, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 23, 2026 08:19:14 UTC">November 23, 2026</span>
   </span>
 
     

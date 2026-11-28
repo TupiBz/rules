@@ -378,9 +378,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in SF Police Departament](http://www.rpg.b-zone.ro/factions/apply/sfpd)
-- [Membrii SF Police Departament](http://www.rpg.b-zone.ro/factions/members/sfpd)
-- [Reclamatii SF Police Departament](http://www.rpg.b-zone.ro/factions/reports/sfpd)
-- [Rapoarte de activitate SF Police Departament](http://www.rpg.b-zone.ro/factions/factionReports/sfpd)
-- [Loguri SF Police Departament](http://www.rpg.b-zone.ro/factions/logs/sfpd)
-- [Lista cu aplicatii SF Police Departament](http://www.rpg.b-zone.ro/factions/applications/sfpd)
+- [Aplica in SF Police Departament](https://www.rpg.b-zone.ro/factions/apply/sfpd)
+- [Membrii SF Police Departament](https://www.rpg.b-zone.ro/factions/members/sfpd)
+- [Reclamatii SF Police Departament](https://www.rpg.b-zone.ro/factions/reports/sfpd)
+- [Rapoarte de activitate SF Police Departament](https://www.rpg.b-zone.ro/factions/factionReports/sfpd)
+- [Loguri SF Police Departament](https://www.rpg.b-zone.ro/factions/logs/sfpd)
+- [Lista cu aplicatii SF Police Departament](https://www.rpg.b-zone.ro/factions/applications/sfpd)

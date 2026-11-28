@@ -253,10 +253,10 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in Red Dragon Triad](http://www.rpg.b-zone.ro/factions/apply/reddragon)
-- [Membrii Red Dragon Triad](http://www.rpg.b-zone.ro/factions/members/reddragon)
-- [Reclamatii Red Dragon Triad](http://www.rpg.b-zone.ro/factions/reports/reddragon)
-- [Rapoarte de activitate Red Dragon Triad](http://www.rpg.b-zone.ro/factions/factionReports/reddragon)
-- [Loguri Red Dragon Triad](http://www.rpg.b-zone.ro/factions/logs/reddragon)
-- [Lista cu aplicatii Red Dragon Triad](http://www.rpg.b-zone.ro/factions/applications/reddragon)
-- [Pagina cu Waruri](http://www.rpg.b-zone.ro/wars/)
+- [Aplica in Red Dragon Triad](https://www.rpg.b-zone.ro/factions/apply/reddragon)
+- [Membrii Red Dragon Triad](https://www.rpg.b-zone.ro/factions/members/reddragon)
+- [Reclamatii Red Dragon Triad](https://www.rpg.b-zone.ro/factions/reports/reddragon)
+- [Rapoarte de activitate Red Dragon Triad](https://www.rpg.b-zone.ro/factions/factionReports/reddragon)
+- [Loguri Red Dragon Triad](https://www.rpg.b-zone.ro/factions/logs/reddragon)
+- [Lista cu aplicatii Red Dragon Triad](https://www.rpg.b-zone.ro/factions/applications/reddragon)
+- [Pagina cu Waruri](https://www.rpg.b-zone.ro/wars/)

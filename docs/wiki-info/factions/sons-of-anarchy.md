@@ -237,9 +237,9 @@ Ofilirea este anuntata factiunii, iar proprietarul este notificat daca este onli
 
 ## Legaturi utile
 
-- [Aplica in Sons of Anarchy](http://www.rpg.b-zone.ro/factions/apply/soa)
-- [Membrii Sons of Anarchy](http://www.rpg.b-zone.ro/factions/members/soa)
-- [Reclamatii Sons of Anarchy](http://www.rpg.b-zone.ro/factions/reports/soa)
-- [Rapoarte de activitate Sons of Anarchy](http://www.rpg.b-zone.ro/factions/factionReports/soa)
-- [Loguri Sons of Anarchy](http://www.rpg.b-zone.ro/factions/logs/soa)
-- [Lista cu aplicatii Sons of Anarchy](http://www.rpg.b-zone.ro/factions/applications/soa)
+- [Aplica in Sons of Anarchy](https://www.rpg.b-zone.ro/factions/apply/soa)
+- [Membrii Sons of Anarchy](https://www.rpg.b-zone.ro/factions/members/soa)
+- [Reclamatii Sons of Anarchy](https://www.rpg.b-zone.ro/factions/reports/soa)
+- [Rapoarte de activitate Sons of Anarchy](https://www.rpg.b-zone.ro/factions/factionReports/soa)
+- [Loguri Sons of Anarchy](https://www.rpg.b-zone.ro/factions/logs/soa)
+- [Lista cu aplicatii Sons of Anarchy](https://www.rpg.b-zone.ro/factions/applications/soa)

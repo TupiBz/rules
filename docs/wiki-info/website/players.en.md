@@ -16,7 +16,7 @@ icon: material/account-group
 
 As the title says, this page contains information about the server's players. There are certain tabs that make up the "Players" category as follows:
 
-[**Players** RPG](http://www.rpg.b-zone.ro/players/online)
+[**Players** RPG](https://www.rpg.b-zone.ro/players/online)
 
 ## Online players
 

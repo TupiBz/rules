@@ -183,9 +183,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi Utile
 
-- [Aplica in School Instructors LS](http://www.rpg.b-zone.ro/factions/apply/lsinstructors)
-- [Membrii School Instructors LS](http://www.rpg.b-zone.ro/factions/members/lsinstructors)
-- [Reclamatii School Instructors LS](http://www.rpg.b-zone.ro/factions/reports/lsinstructors)
-- [Rapoarte de activitate School Instructors LS](http://www.rpg.b-zone.ro/factions/factionReports/lsinstructors)
-- [Loguri School Instructors LS](http://www.rpg.b-zone.ro/factions/logs/lsinstructors)
-- [Lista cu aplicatii School Instructors LS](http://www.rpg.b-zone.ro/factions/applications/lsinstructors)
+- [Aplica in School Instructors LS](https://www.rpg.b-zone.ro/factions/apply/lsinstructors)
+- [Membrii School Instructors LS](https://www.rpg.b-zone.ro/factions/members/lsinstructors)
+- [Reclamatii School Instructors LS](https://www.rpg.b-zone.ro/factions/reports/lsinstructors)
+- [Rapoarte de activitate School Instructors LS](https://www.rpg.b-zone.ro/factions/factionReports/lsinstructors)
+- [Loguri School Instructors LS](https://www.rpg.b-zone.ro/factions/logs/lsinstructors)
+- [Lista cu aplicatii School Instructors LS](https://www.rpg.b-zone.ro/factions/applications/lsinstructors)

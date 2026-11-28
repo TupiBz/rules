@@ -16,7 +16,7 @@ icon: material/account-group
 
 Dupa cum bine spune titlul, aceasta pagina cuprinde informatii despre jucatorii serverului. Exista anumite file ce compun categoria "Jucatori" dupa cum urmeaza:
 
-[**Jucatori** RPG](http://www.rpg.b-zone.ro/players/online)
+[**Jucatori** RPG](https://www.rpg.b-zone.ro/players/online)
 
 ## Online players
 

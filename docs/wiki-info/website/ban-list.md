@@ -6,7 +6,7 @@ icon: material/gavel
 
 Mai jos gasesti link-uri catre Ban list:
 
-* [RPG.B-ZONE.RO](http://www.rpg.b-zone.ro/bans/viewall)
+* [RPG.B-ZONE.RO](https://www.rpg.b-zone.ro/bans/viewall)
 
 Daca un cont a fost banat sau inca mai este, cu siguranta va aparea in lista banurilor. Informatiile sunt prezentate sub forma unui tabel, fiecare linie reprezentand o sanctiune. Tabelul este structurat dupa cum urmeaza:
 
@@ -22,4 +22,4 @@ Daca un cont a fost banat sau inca mai este, cu siguranta va aparea in lista ban
 * **Duration**: Aceasta este data expirarii banului. In cazul in care banul este permanent, va fi afisat cuvantul "Permanent".
 * **Reason**: Aceasta coloana contine motivul sanctionarii.
 
-Jucatorii care considera ca au fost sanctionati pe nedrept pot cere reevaluarea sanctiunii: [Unban Requests](http://www.rpg.b-zone.ro/players/unbanRequests)
+Jucatorii care considera ca au fost sanctionati pe nedrept pot cere reevaluarea sanctiunii: [Unban Requests](https://www.rpg.b-zone.ro/players/unbanRequests)

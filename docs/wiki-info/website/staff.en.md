@@ -13,7 +13,7 @@ The **Staff** page represents the brain of the community. There you can find the
 
 In the left menu, the three categories of people who are part of the Staff are presented. Each sub-page contains informative tables that show the name of the Staff member and the date they last logged in.
 
-[STAFF RPG](http://www.rpg.b-zone.ro/staff)
+[STAFF RPG](https://www.rpg.b-zone.ro/staff)
 
 ## Admins
 

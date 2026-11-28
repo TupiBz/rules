@@ -532,7 +532,7 @@ In timpul warului, la fiecare 5 minute se va spawna aleatoriu pe turf o cutie bo
 
 *Nota: Folosirea comenzii /ram pentru intrarea intr-un HQ de clan este restricţionata de regulamentele celor doua tipuri de facţiuni.*
 
-*Nota: Interioarele clan HQ-urilor pot fi gasite [aici](http://weedarr.wikidot.com/interior).*
+*Nota: Interioarele clan HQ-urilor pot fi gasite [aici](https://weedarr.wikidot.com/interior).*
 
 ### Inactivitatea Clanului
 Odata ce un clan este considerat inactiv, acestuia ii este luat HQ-ul pentru a putea fi luat de catre alt clan mai activ.

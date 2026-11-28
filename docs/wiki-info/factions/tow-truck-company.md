@@ -142,9 +142,9 @@ Prin aceasta comanda poti umple canistra de combustibil unui jucator pentru a o 
 
 ## Legaturi utile
 
-- [Aplica in Tow Truck Company](http://www.rpg.b-zone.ro/factions/apply/ttc)
-- [Membrii Tow Truck Company](http://www.rpg.b-zone.ro/factions/members/ttc)
-- [Reclamatii Tow Truck Company](http://www.rpg.b-zone.ro/factions/reports/ttc)
-- [Rapoarte de activitate Tow Truck Company](http://www.rpg.b-zone.ro/factions/factionReports/ttc)
-- [Loguri Tow Truck Company](http://www.rpg.b-zone.ro/factions/logs/ttc)
-- [Lista cu aplicatii Tow Truck Company](http://www.rpg.b-zone.ro/factions/applications/ttc)
+- [Aplica in Tow Truck Company](https://www.rpg.b-zone.ro/factions/apply/ttc)
+- [Membrii Tow Truck Company](https://www.rpg.b-zone.ro/factions/members/ttc)
+- [Reclamatii Tow Truck Company](https://www.rpg.b-zone.ro/factions/reports/ttc)
+- [Rapoarte de activitate Tow Truck Company](https://www.rpg.b-zone.ro/factions/factionReports/ttc)
+- [Loguri Tow Truck Company](https://www.rpg.b-zone.ro/factions/logs/ttc)
+- [Lista cu aplicatii Tow Truck Company](https://www.rpg.b-zone.ro/factions/applications/ttc)

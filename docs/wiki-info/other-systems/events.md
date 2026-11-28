@@ -135,10 +135,10 @@ Unele evenimente (ex: SMS, Trivia, Whisper) se vor putea desfasura numai in lume
 
 ### Evenimentul X/O
 
-* Se desfasoara intr-o [locatie special amenajata](http://imgur.com/a/JZv21) si reprezinta un tip de eveniment interactiv prin care organizatorii adreseaza intrebari jucatorilor, iar acestia trebuie sa se deplaseze in zona corespunzatoare raspunsului corect (X pentru NU si O pentru DA).
+* Se desfasoara intr-o [locatie special amenajata](https://imgur.com/a/JZv21) si reprezinta un tip de eveniment interactiv prin care organizatorii adreseaza intrebari jucatorilor, iar acestia trebuie sa se deplaseze in zona corespunzatoare raspunsului corect (X pentru NU si O pentru DA).
 * Pentru adresarea unei intrebari se va folosi comanda */xoquestion* si se vor adresa intrebari la care se poate raspunde prin DA sau NU.
 * Participantii vor avea la dispozitie 10 secunde sa aleaga partea in care vor sta (zona X pentru NU sau zona O pentru DA).
-* Participantii care se afla in partea raspunsului gresit in momentul in care se scurg cele 10 secunde, vor cadea in apa deoarece [se vor deschide trapele zonei respective](http://imgur.com/a/Bh4JF) (si vor muri cateva secunde mai tarziu).
+* Participantii care se afla in partea raspunsului gresit in momentul in care se scurg cele 10 secunde, vor cadea in apa deoarece [se vor deschide trapele zonei respective](https://imgur.com/a/Bh4JF) (si vor muri cateva secunde mai tarziu).
 
 ### Evenimentul Patratele Riscante
 * Se desfasoara intr-o locatie special amenajata si reprezinta un tip de eveniment interactiv prin care jucatorii vor trebui sa doboare podeaua pentru a dobora ceilalti concurenti folosind un **SD-Pistol** si sa ramana in viata.

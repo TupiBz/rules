@@ -226,9 +226,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi Utile
 
-- [Aplica in Paramedics](http://www.rpg.b-zone.ro/factions/apply/paramedics)
-- [Membrii Paramedics](http://www.rpg.b-zone.ro/factions/members/paramedics)
-- [Reclamatii Paramedics](http://www.rpg.b-zone.ro/factions/reports/paramedics)
-- [Rapoarte de activitate Paramedics](http://www.rpg.b-zone.ro/factions/factionReports/paramedics)
-- [Loguri Paramedics](http://www.rpg.b-zone.ro/factions/logs/paramedics)
-- [Lista cu aplicatii Paramedics](http://www.rpg.b-zone.ro/factions/applications/paramedics)
+- [Aplica in Paramedics](https://www.rpg.b-zone.ro/factions/apply/paramedics)
+- [Membrii Paramedics](https://www.rpg.b-zone.ro/factions/members/paramedics)
+- [Reclamatii Paramedics](https://www.rpg.b-zone.ro/factions/reports/paramedics)
+- [Rapoarte de activitate Paramedics](https://www.rpg.b-zone.ro/factions/factionReports/paramedics)
+- [Loguri Paramedics](https://www.rpg.b-zone.ro/factions/logs/paramedics)
+- [Lista cu aplicatii Paramedics](https://www.rpg.b-zone.ro/factions/applications/paramedics)

@@ -259,10 +259,10 @@ Through this command those who are designated with the function of tester by the
 
 ## Useful Links
 
-- [Apply to The Tsar Bratva](http://www.rpg.b-zone.ro/factions/apply/tsarbratva)
-- [Members The Tsar Bratva](http://www.rpg.b-zone.ro/factions/members/tsarbratva)
-- [Complaints The Tsar Bratva](http://www.rpg.b-zone.ro/factions/reports/tsarbratva)
-- [Activity Reports The Tsar Bratva](http://www.rpg.b-zone.ro/factions/factiotsarbratvaeports/tsarbratva)
-- [Logs The Tsar Bratva](http://www.rpg.b-zone.ro/factions/logs/tsarbratva)
-- [Applications List The Tsar Bratva](http://www.rpg.b-zone.ro/factions/applications/tsarbratva)
-- [Wars Page](http://www.rpg.b-zone.ro/wars/)
+- [Apply to The Tsar Bratva](https://www.rpg.b-zone.ro/factions/apply/tsarbratva)
+- [Members The Tsar Bratva](https://www.rpg.b-zone.ro/factions/members/tsarbratva)
+- [Complaints The Tsar Bratva](https://www.rpg.b-zone.ro/factions/reports/tsarbratva)
+- [Activity Reports The Tsar Bratva](https://www.rpg.b-zone.ro/factions/factiotsarbratvaeports/tsarbratva)
+- [Logs The Tsar Bratva](https://www.rpg.b-zone.ro/factions/logs/tsarbratva)
+- [Applications List The Tsar Bratva](https://www.rpg.b-zone.ro/factions/applications/tsarbratva)
+- [Wars Page](https://www.rpg.b-zone.ro/wars/)

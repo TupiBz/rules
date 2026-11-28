@@ -253,10 +253,10 @@ With this command those designated as testers by the faction leader can go on du
 
 ## Useful Links
 
-- [Apply to Red Dragon Triad](http://www.rpg.b-zone.ro/factions/apply/reddragon)
-- [Red Dragon Triad Members](http://www.rpg.b-zone.ro/factions/members/reddragon)
-- [Red Dragon Triad Complaints](http://www.rpg.b-zone.ro/factions/reports/reddragon)
-- [Red Dragon Triad Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/reddragon)
-- [Red Dragon Triad Logs](http://www.rpg.b-zone.ro/factions/logs/reddragon)
-- [Red Dragon Triad Application List](http://www.rpg.b-zone.ro/factions/applications/reddragon)
-- [Wars Page](http://www.rpg.b-zone.ro/wars/)
+- [Apply to Red Dragon Triad](https://www.rpg.b-zone.ro/factions/apply/reddragon)
+- [Red Dragon Triad Members](https://www.rpg.b-zone.ro/factions/members/reddragon)
+- [Red Dragon Triad Complaints](https://www.rpg.b-zone.ro/factions/reports/reddragon)
+- [Red Dragon Triad Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/reddragon)
+- [Red Dragon Triad Logs](https://www.rpg.b-zone.ro/factions/logs/reddragon)
+- [Red Dragon Triad Application List](https://www.rpg.b-zone.ro/factions/applications/reddragon)
+- [Wars Page](https://www.rpg.b-zone.ro/wars/)

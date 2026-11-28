@@ -6,7 +6,7 @@ icon: material/puzzle
   ![Audio Plugin](/images/wiki/general/Audioplugin.png){ width="400" }
 </figure>
 
-* Serverele de samp ale comunitatii prezinta anumite posturi de radio care nu functioneaza in cazul in care nu aveti instalat un plugin special. Pentru a scapa de aceasta problema, accesati [acest link](http://b-zone.ro/audio/) pentru a descarca pluginul.
+* Serverele de samp ale comunitatii prezinta anumite posturi de radio care nu functioneaza in cazul in care nu aveti instalat un plugin special. Pentru a scapa de aceasta problema, accesati [acest link](https://b-zone.ro/audio/) pentru a descarca pluginul.
 * Inainte sa incepeti instalarea plugin-ului, asigurati-va ca jocul GTA San Andreas este inchis.
 * Urmati instructiunile de instalare, pana la finalizarea instalarii.
 

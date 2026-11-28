@@ -336,9 +336,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in National Guard](http://www.rpg.b-zone.ro/factions/apply/ng)
-- [Membrii National Guard](http://www.rpg.b-zone.ro/factions/members/ng)
-- [Reclamatii National Guard](http://www.rpg.b-zone.ro/factions/reports/ng)
-- [Rapoarte de activitate National Guard](http://www.rpg.b-zone.ro/factions/factionReports/ng)
-- [Loguri National Guard](http://www.rpg.b-zone.ro/factions/logs/ng)
-- [Lista cu aplicatii National Guard](http://www.rpg.b-zone.ro/factions/applications/ng)
+- [Aplica in National Guard](https://www.rpg.b-zone.ro/factions/apply/ng)
+- [Membrii National Guard](https://www.rpg.b-zone.ro/factions/members/ng)
+- [Reclamatii National Guard](https://www.rpg.b-zone.ro/factions/reports/ng)
+- [Rapoarte de activitate National Guard](https://www.rpg.b-zone.ro/factions/factionReports/ng)
+- [Loguri National Guard](https://www.rpg.b-zone.ro/factions/logs/ng)
+- [Lista cu aplicatii National Guard](https://www.rpg.b-zone.ro/factions/applications/ng)

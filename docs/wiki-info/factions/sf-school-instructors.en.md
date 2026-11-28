@@ -186,9 +186,9 @@ With this command, those who are designated with the tester function by the fact
 
 ## Useful Links
 
-- [Apply to School Instructors SF](http://www.rpg.b-zone.ro/factions/apply/sfinstructors)
-- [School Instructors SF Members](http://www.rpg.b-zone.ro/factions/members/sfinstructors)
-- [School Instructors SF Complaints](http://www.rpg.b-zone.ro/factions/reports/sfinstructors)
-- [School Instructors SF Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/sfinstructors)
-- [School Instructors SF Logs](http://www.rpg.b-zone.ro/factions/logs/sfinstructors)
-- [School Instructors SF Application List](http://www.rpg.b-zone.ro/factions/applications/sfinstructors)
+- [Apply to School Instructors SF](https://www.rpg.b-zone.ro/factions/apply/sfinstructors)
+- [School Instructors SF Members](https://www.rpg.b-zone.ro/factions/members/sfinstructors)
+- [School Instructors SF Complaints](https://www.rpg.b-zone.ro/factions/reports/sfinstructors)
+- [School Instructors SF Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/sfinstructors)
+- [School Instructors SF Logs](https://www.rpg.b-zone.ro/factions/logs/sfinstructors)
+- [School Instructors SF Application List](https://www.rpg.b-zone.ro/factions/applications/sfinstructors)

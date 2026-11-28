@@ -257,10 +257,10 @@ Through this command those who are designated with the function of tester by the
 
 ## Useful Links
 
-- [Apply to Verdant Family](http://www.rpg.b-zone.ro/factions/apply/verdant)
-- [Members Verdant Family](http://www.rpg.b-zone.ro/factions/members/verdant)
-- [Complaints Verdant Family](http://www.rpg.b-zone.ro/factions/reports/verdant)
-- [Activity Reports Verdant Family](http://www.rpg.b-zone.ro/factions/factioverdanteports/verdant)
-- [Logs Verdant Family](http://www.rpg.b-zone.ro/factions/logs/verdant)
-- [Applications List Verdant Family](http://www.rpg.b-zone.ro/factions/applications/verdant)
-- [Wars Page](http://www.rpg.b-zone.ro/wars/)
+- [Apply to Verdant Family](https://www.rpg.b-zone.ro/factions/apply/verdant)
+- [Members Verdant Family](https://www.rpg.b-zone.ro/factions/members/verdant)
+- [Complaints Verdant Family](https://www.rpg.b-zone.ro/factions/reports/verdant)
+- [Activity Reports Verdant Family](https://www.rpg.b-zone.ro/factions/factioverdanteports/verdant)
+- [Logs Verdant Family](https://www.rpg.b-zone.ro/factions/logs/verdant)
+- [Applications List Verdant Family](https://www.rpg.b-zone.ro/factions/applications/verdant)
+- [Wars Page](https://www.rpg.b-zone.ro/wars/)

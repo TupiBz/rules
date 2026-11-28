@@ -191,4 +191,4 @@ The /top command will display the names of the gangs that hold the territories f
 To leave the war round you can use this command, but for 3 minutes you will not be able to re-enter.
 
 ## External links
-[**Wars page**](http://www.rpg.b-zone.ro/wars)
+[**Wars page**](https://www.rpg.b-zone.ro/wars)

@@ -246,10 +246,10 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in Vietnamese Boys](http://www.rpg.b-zone.ro/factions/apply/vietnamese)
-- [Membrii Vietnamese Boys](http://www.rpg.b-zone.ro/factions/members/vietnamese)
-- [Reclamatii Vietnamese Boys](http://www.rpg.b-zone.ro/factions/reports/vietnamese)
-- [Rapoarte de activitate Vietnamese Boys](http://www.rpg.b-zone.ro/factions/factionReports/vietnamese)
-- [Loguri Vietnamese Boys](http://www.rpg.b-zone.ro/factions/logs/vietnamese)
-- [Lista cu aplicatii Vietnamese Boys](http://www.rpg.b-zone.ro/factions/applications/vietnamese)
-- [Pagina cu Waruri](http://www.rpg.b-zone.ro/wars/)
+- [Aplica in Vietnamese Boys](https://www.rpg.b-zone.ro/factions/apply/vietnamese)
+- [Membrii Vietnamese Boys](https://www.rpg.b-zone.ro/factions/members/vietnamese)
+- [Reclamatii Vietnamese Boys](https://www.rpg.b-zone.ro/factions/reports/vietnamese)
+- [Rapoarte de activitate Vietnamese Boys](https://www.rpg.b-zone.ro/factions/factionReports/vietnamese)
+- [Loguri Vietnamese Boys](https://www.rpg.b-zone.ro/factions/logs/vietnamese)
+- [Lista cu aplicatii Vietnamese Boys](https://www.rpg.b-zone.ro/factions/applications/vietnamese)
+- [Pagina cu Waruri](https://www.rpg.b-zone.ro/wars/)

@@ -11,7 +11,7 @@ icon: material/sword-cross
 
 Pagina warurilor este in special dedicata mafioti serverului RPG. Aceasta cuprinde cateva sub-categorii aflate in partea stanga a websiteului:
 
-[**Waruri** RPG](http://www.rpg.b-zone.ro/wars)
+[**Waruri** RPG](https://www.rpg.b-zone.ro/wars)
 
 ## Turfs
 

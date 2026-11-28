@@ -256,10 +256,10 @@ Through this command, those designated with the tester function by the faction l
 
 ## Useful Links
 
-- [Apply to Avispa Rifa](http://www.rpg.b-zone.ro/factions/apply/avispa)
-- [Avispa Rifa Members](http://www.rpg.b-zone.ro/factions/members/avispa)
-- [Avispa Rifa Complaints](http://www.rpg.b-zone.ro/factions/reports/avispa)
-- [Avispa Rifa Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/avispa)
-- [Avispa Rifa Logs](http://www.rpg.b-zone.ro/factions/logs/avispa)
-- [Avispa Rifa Applications List](http://www.rpg.b-zone.ro/factions/applications/avispa)
-- [Wars Page](http://www.rpg.b-zone.ro/wars/)
+- [Apply to Avispa Rifa](https://www.rpg.b-zone.ro/factions/apply/avispa)
+- [Avispa Rifa Members](https://www.rpg.b-zone.ro/factions/members/avispa)
+- [Avispa Rifa Complaints](https://www.rpg.b-zone.ro/factions/reports/avispa)
+- [Avispa Rifa Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/avispa)
+- [Avispa Rifa Logs](https://www.rpg.b-zone.ro/factions/logs/avispa)
+- [Avispa Rifa Applications List](https://www.rpg.b-zone.ro/factions/applications/avispa)
+- [Wars Page](https://www.rpg.b-zone.ro/wars/)

@@ -21,7 +21,7 @@
 <p style="padding-top: 60px;"><span style="font-weight: bold; font-size: 24px; text-decoration: underline; letter-spacing: 2px;">METODA II</span><br><span style="font-weight:bold; letter-spacing: 1px;">PINTR-O UNITATE VIRTUALA (.iso)</span></p>
 <details>
 <summary style="font-weight: bold; font-style: italic;">Citeste mai mult</summary>
-<p style="line-height: 35px;"><b>1.</b> Pentru a putea descarca jocul GTA San Andreas, aveti nevoie de aplicația <a href="http://www.utorrent.com/intl/en/downloads/complete/track/stable/os/windows">µTorrent</a>.<br>
+<p style="line-height: 35px;"><b>1.</b> Pentru a putea descarca jocul GTA San Andreas, aveti nevoie de aplicația <a href="https://www.utorrent.com/intl/en/downloads/complete/track/stable/os/windows">µTorrent</a>.<br>
 <b>2.</b> Descărcarea imaginii .iso este facilitată de <a href="magnet:?xt=urn:btih:6abb5be16784ee66dd2f1dbd5cb86730464974e0&dn=Grand+Theft+Auto+San+Andreas-HOODLUM+&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fzer0day.ch%3A1337&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Fexodus.desync.com%3A6969">acest torrent (magnet) (3.95 GB)</a> pe care trebuie să îl accesați.<br>
 <b>3.</b> Aplicația µTorrent va începe descărcarea jocului GTA San Andreas.<br>
 <b>4.</b> După finalizarea descărcarii jocului, veți găsi un fișier denumit <b><i>hlm-gtasa.iso</i></b>. Pentru a deschide fișierul respectiv, există mai multe soluții, cea mai eficientă fiind folosirea software-ului <a href="http://www.disk-tools.com/download/daemon">Daemon Tools</a>.<br>

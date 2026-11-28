@@ -198,9 +198,9 @@ Agentul nu primeste timp de asteptarea in urmatoarele situatii tratate de catre 
 
 ## Legaturi utile
 
-- [Aplica in Hitmen Agency](http://www.rpg.b-zone.ro/factions/apply/hitmen)
-- [Membrii Hitmen Agency](http://www.rpg.b-zone.ro/factions/members/hitmen)
-- [Reclamatii Hitmen Agency](http://www.rpg.b-zone.ro/factions/reports/hitmen)
-- [Rapoarte de activitate Hitmen Agency](http://www.rpg.b-zone.ro/factions/factionReports/hitmen)
-- [Loguri Hitmen Agency](http://www.rpg.b-zone.ro/factions/logs/hitmen)
-- [Lista cu aplicatii Hitmen Agency](http://www.rpg.b-zone.ro/factions/applications/hitmen)
+- [Aplica in Hitmen Agency](https://www.rpg.b-zone.ro/factions/apply/hitmen)
+- [Membrii Hitmen Agency](https://www.rpg.b-zone.ro/factions/members/hitmen)
+- [Reclamatii Hitmen Agency](https://www.rpg.b-zone.ro/factions/reports/hitmen)
+- [Rapoarte de activitate Hitmen Agency](https://www.rpg.b-zone.ro/factions/factionReports/hitmen)
+- [Loguri Hitmen Agency](https://www.rpg.b-zone.ro/factions/logs/hitmen)
+- [Lista cu aplicatii Hitmen Agency](https://www.rpg.b-zone.ro/factions/applications/hitmen)

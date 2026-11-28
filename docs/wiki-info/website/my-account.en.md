@@ -23,7 +23,7 @@ Each player is able to access the "My Account" branch only if they are authentic
 
 **Note:** You can find out what the usual in-game commands that affect your account are by clicking [here](../useful-commands/account.md).
 
-[Your Account](http://www.rpg.b-zone.ro/account/general)
+[Your Account](https://www.rpg.b-zone.ro/account/general)
 
 ## General Information
 

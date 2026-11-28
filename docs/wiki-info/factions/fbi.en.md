@@ -333,9 +333,9 @@ Through this command those who are designated with the tester function by the fa
 
 ## Useful Links
 
-- [Apply to Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/apply/fbi)
-- [Members Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/members/fbi)
-- [Complaints Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/reports/fbi)
-- [Activity Reports Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/factiofbieports/fbi)
-- [Logs Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/logs/fbi)
-- [Applications List Federal Bureau of Investigations](http://www.rpg.b-zone.ro/factions/applications/fbi)
+- [Apply to Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/apply/fbi)
+- [Members Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/members/fbi)
+- [Complaints Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/reports/fbi)
+- [Activity Reports Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/factiofbieports/fbi)
+- [Logs Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/logs/fbi)
+- [Applications List Federal Bureau of Investigations](https://www.rpg.b-zone.ro/factions/applications/fbi)

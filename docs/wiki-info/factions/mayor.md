@@ -90,9 +90,9 @@ Este o comanda folosita de primar pentru a seta taxa pe care fiecare jucator o p
 
 ## Legaturi utile
 
-- [Aplica in Mayor](http://www.rpg.b-zone.ro/factions/apply/mayor)
-- [Membrii Mayor](http://www.rpg.b-zone.ro/factions/members/mayor)
-- [Reclamatii Mayor](http://www.rpg.b-zone.ro/factions/reports/mayor)
-- [Rapoarte de activitate Mayor](http://www.rpg.b-zone.ro/factions/factionReports/mayor)
-- [Loguri Mayor](http://www.rpg.b-zone.ro/factions/logs/mayor)
-- [Lista cu aplicatii Mayor](http://www.rpg.b-zone.ro/factions/applications/mayor)
+- [Aplica in Mayor](https://www.rpg.b-zone.ro/factions/apply/mayor)
+- [Membrii Mayor](https://www.rpg.b-zone.ro/factions/members/mayor)
+- [Reclamatii Mayor](https://www.rpg.b-zone.ro/factions/reports/mayor)
+- [Rapoarte de activitate Mayor](https://www.rpg.b-zone.ro/factions/factionReports/mayor)
+- [Loguri Mayor](https://www.rpg.b-zone.ro/factions/logs/mayor)
+- [Lista cu aplicatii Mayor](https://www.rpg.b-zone.ro/factions/applications/mayor)

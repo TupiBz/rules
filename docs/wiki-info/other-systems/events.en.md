@@ -135,10 +135,10 @@ Some events (e.g., SMS, Trivia, Whisper) can only take place in the world availa
 
 ### X/O Event
 
-* It takes place in a [specially designed location](http://imgur.com/a/JZv21) and represents an interactive type of event where organizers ask players questions, and they must move to the area corresponding to the correct answer (X for NO and O for YES).
+* It takes place in a [specially designed location](https://imgur.com/a/JZv21) and represents an interactive type of event where organizers ask players questions, and they must move to the area corresponding to the correct answer (X for NO and O for YES).
 * To ask a question, the */xoquestion* command will be used and questions that can be answered with YES or NO will be asked.
 * Participants will have 10 seconds to choose which side to stand on (zone X for NO or zone O for YES).
-* Participants who are on the wrong answer side when the 10 seconds elapse will fall into the water because [the trapdoors of that zone will open](http://imgur.com/a/Bh4JF) (and they will die a few seconds later).
+* Participants who are on the wrong answer side when the 10 seconds elapse will fall into the water because [the trapdoors of that zone will open](https://imgur.com/a/Bh4JF) (and they will die a few seconds later).
 
 ### Risky Squares Event
 * It takes place in a specially designed location and represents an interactive type of event where players will have to knock down the floor to knock down other competitors using an **SD-Pistol** and stay alive.

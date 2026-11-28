@@ -203,7 +203,8 @@ Pentru a jefui o banca aveti nevoie de:
 ### Procesul de jefuire
 
 * Daca exista cel putin 4 membri in echipa, creatorul echipei va vedea pe tabelul afisat prin tastarea comenzii /rob, o optiune numita "Next Step" ("Etapa Urmatoare").
-* Aceasta optiune va trimite creatorul echipei catre o lista cu 21 locatii dintre care o poate alege pe cea care urmeaza a fi jefuita.
+* Aceasta optiune va trimite creatorul echipei catre o lista cu 21 locatii dintre care o poate alege pe cea care urmeaza a fi jefuita. Lista nu arata care locatii sunt deja ocupate de alte echipe.
+* La alegerea locatiei, fiecarui membru i se vor consuma 3 Puncte de Jaf. Daca locatia aleasa este deja ocupata de alta echipa, echipa va primi automat o locatie libera aleasa la intamplare din acelasi oras (sau din alt oras, daca toate locatiile din acel oras sunt ocupate). Daca toate cele 21 de locatii sunt ocupate, nu se consuma puncte si va trebui sa incercati mai tarziu.
 * Odata aleasa o locatie, toti membrii vor primi acces la chat-ul /rc, vizibil doar acelei echipe.
 
 
@@ -216,7 +217,7 @@ Roluri disponibile sunt:
 - *Scout* - are misiunea de a merge intr-o anumita locatie pentru a inchiria armament, dupa care va trebui sa mearga la locatia jafului, sa urce pe un acoperis invecinat si sa distruga cele 4 camere de supraveghere.
 - *Gas Man* - are misiunea de a merge intr-o anumita locatie pentru a inchiria fumigene. La momentul potrivit, va fi instiintat sa arunce aproximativ 10 fumigene in fata magazinului.
 
-* Daca toti membrii au cate un rol stabilit, liderul echipei va avea optiunea de a trece la pasul urmator (prin tastarea comenzii /rob). Dupa trecerea la pasul urmator, fiecare membru isi va primi misiunea si se va indrepta catre locatia necesara. De asemenea, fiecarui membru i se vor consuma 3 Puncte de Jaf.
+* Daca toti membrii au cate un rol stabilit, liderul echipei va avea optiunea de a trece la pasul urmator (prin tastarea comenzii /rob). Dupa trecerea la pasul urmator, fiecare membru isi va primi misiunea si se va indrepta catre locatia necesara.
 
 * Odata ce misiunile celor 4 roluri au fost indeplinite, toata echipa primeste permisiunea de a intra in magazin si de a incepe jaful. Un membru poate fura un anumit numar de bijuterii odata, in functie de skill:
 

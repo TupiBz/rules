@@ -378,9 +378,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in LV Police Departament](http://www.rpg.b-zone.ro/factions/apply/lvpd)
-- [Membrii LV Police Departament](http://www.rpg.b-zone.ro/factions/members/lvpd)
-- [Reclamatii LV Police Departament](http://www.rpg.b-zone.ro/factions/reports/lvpd)
-- [Rapoarte de activitate LV Police Departament](http://www.rpg.b-zone.ro/factions/factionReports/lvpd)
-- [Loguri LV Police Departament](http://www.rpg.b-zone.ro/factions/logs/lvpd)
-- [Lista cu aplicatii LV Police Departament](http://www.rpg.b-zone.ro/factions/applications/lvpd)
+- [Aplica in LV Police Departament](https://www.rpg.b-zone.ro/factions/apply/lvpd)
+- [Membrii LV Police Departament](https://www.rpg.b-zone.ro/factions/members/lvpd)
+- [Reclamatii LV Police Departament](https://www.rpg.b-zone.ro/factions/reports/lvpd)
+- [Rapoarte de activitate LV Police Departament](https://www.rpg.b-zone.ro/factions/factionReports/lvpd)
+- [Loguri LV Police Departament](https://www.rpg.b-zone.ro/factions/logs/lvpd)
+- [Lista cu aplicatii LV Police Departament](https://www.rpg.b-zone.ro/factions/applications/lvpd)

@@ -90,9 +90,9 @@ It is a command used by the mayor to set the tax that each player pays at each p
 
 ## Useful Links
 
-- [Apply to Mayor](http://www.rpg.b-zone.ro/factions/apply/mayor)
-- [Mayor Members](http://www.rpg.b-zone.ro/factions/members/mayor)
-- [Mayor Complaints](http://www.rpg.b-zone.ro/factions/reports/mayor)
-- [Mayor Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/mayor)
-- [Mayor Logs](http://www.rpg.b-zone.ro/factions/logs/mayor)
-- [Mayor Applications List](http://www.rpg.b-zone.ro/factions/applications/mayor)
+- [Apply to Mayor](https://www.rpg.b-zone.ro/factions/apply/mayor)
+- [Mayor Members](https://www.rpg.b-zone.ro/factions/members/mayor)
+- [Mayor Complaints](https://www.rpg.b-zone.ro/factions/reports/mayor)
+- [Mayor Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/mayor)
+- [Mayor Logs](https://www.rpg.b-zone.ro/factions/logs/mayor)
+- [Mayor Applications List](https://www.rpg.b-zone.ro/factions/applications/mayor)

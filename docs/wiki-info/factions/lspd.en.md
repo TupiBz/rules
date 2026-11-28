@@ -374,9 +374,9 @@ Through this command those who are designated with the tester function by the fa
 
 ## Useful Links
 
-- [Apply to LS Police Department](http://www.rpg.b-zone.ro/factions/apply/lspd)
-- [LS Police Department Members](http://www.rpg.b-zone.ro/factions/members/lspd)
-- [LS Police Department Complaints](http://www.rpg.b-zone.ro/factions/reports/lspd)
-- [LS Police Department Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/lspd)
-- [LS Police Department Logs](http://www.rpg.b-zone.ro/factions/logs/lspd)
-- [LS Police Department Applications List](http://www.rpg.b-zone.ro/factions/applications/lspd)
+- [Apply to LS Police Department](https://www.rpg.b-zone.ro/factions/apply/lspd)
+- [LS Police Department Members](https://www.rpg.b-zone.ro/factions/members/lspd)
+- [LS Police Department Complaints](https://www.rpg.b-zone.ro/factions/reports/lspd)
+- [LS Police Department Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/lspd)
+- [LS Police Department Logs](https://www.rpg.b-zone.ro/factions/logs/lspd)
+- [LS Police Department Applications List](https://www.rpg.b-zone.ro/factions/applications/lspd)

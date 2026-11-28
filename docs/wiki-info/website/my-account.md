@@ -23,7 +23,7 @@ Fiecare jucator este capabil sa acceseze ramura "Contul Meu" doar daca acesta es
 
 **Nota:** Poti afla care sunt comenzile uzuale din joc ce au efect asupra contului tau, apasand click [aici](../useful-commands/account.md).
 
-[Contul Tau](http://www.rpg.b-zone.ro/account/general)
+[Contul Tau](https://www.rpg.b-zone.ro/account/general)
 
 ## Informatii generale
 

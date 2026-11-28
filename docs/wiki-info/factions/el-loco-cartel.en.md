@@ -258,10 +258,10 @@ Through this command, those designated with the tester function by the faction l
 
 ## Useful Links
 
-- [Apply to El Loco Cartel](http://www.rpg.b-zone.ro/factions/apply/elloco)
-- [El Loco Cartel Members](http://www.rpg.b-zone.ro/factions/members/elloco)
-- [El Loco Cartel Complaints](http://www.rpg.b-zone.ro/factions/reports/elloco)
-- [El Loco Cartel Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/elloco)
-- [El Loco Cartel Logs](http://www.rpg.b-zone.ro/factions/logs/elloco)
-- [El Loco Cartel Applications List](http://www.rpg.b-zone.ro/factions/applications/elloco)
-- [Wars Page](http://www.rpg.b-zone.ro/wars/)
+- [Apply to El Loco Cartel](https://www.rpg.b-zone.ro/factions/apply/elloco)
+- [El Loco Cartel Members](https://www.rpg.b-zone.ro/factions/members/elloco)
+- [El Loco Cartel Complaints](https://www.rpg.b-zone.ro/factions/reports/elloco)
+- [El Loco Cartel Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/elloco)
+- [El Loco Cartel Logs](https://www.rpg.b-zone.ro/factions/logs/elloco)
+- [El Loco Cartel Applications List](https://www.rpg.b-zone.ro/factions/applications/elloco)
+- [Wars Page](https://www.rpg.b-zone.ro/wars/)

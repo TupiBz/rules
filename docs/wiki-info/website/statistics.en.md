@@ -9,7 +9,7 @@ icon: material/chart-bar
 The main page of statistics is represented by the top players. The top is updated based on the level of all players, being displayed in a paginated table.
 Also in sub-pages you can find various statistics about the server such as businesses & houses on the server, list of bans given, etc.
 
-[**Statistics** RPG](http://www.rpg.b-zone.ro/stats)
+[**Statistics** RPG](https://www.rpg.b-zone.ro/stats)
 
 ## Top Achievements
 

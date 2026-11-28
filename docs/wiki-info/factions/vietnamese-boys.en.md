@@ -246,10 +246,10 @@ Through this command, those designated with the tester function by the faction l
 
 ## Useful links
 
-- [Apply to Vietnamese Boys](http://www.rpg.b-zone.ro/factions/apply/vietnamese)
-- [Vietnamese Boys Members](http://www.rpg.b-zone.ro/factions/members/vietnamese)
-- [Vietnamese Boys Complaints](http://www.rpg.b-zone.ro/factions/reports/vietnamese)
-- [Vietnamese Boys Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/vietnamese)
-- [Vietnamese Boys Logs](http://www.rpg.b-zone.ro/factions/logs/vietnamese)
-- [Vietnamese Boys Applications List](http://www.rpg.b-zone.ro/factions/applications/vietnamese)
-- [Wars Page](http://www.rpg.b-zone.ro/wars/)
+- [Apply to Vietnamese Boys](https://www.rpg.b-zone.ro/factions/apply/vietnamese)
+- [Vietnamese Boys Members](https://www.rpg.b-zone.ro/factions/members/vietnamese)
+- [Vietnamese Boys Complaints](https://www.rpg.b-zone.ro/factions/reports/vietnamese)
+- [Vietnamese Boys Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/vietnamese)
+- [Vietnamese Boys Logs](https://www.rpg.b-zone.ro/factions/logs/vietnamese)
+- [Vietnamese Boys Applications List](https://www.rpg.b-zone.ro/factions/applications/vietnamese)
+- [Wars Page](https://www.rpg.b-zone.ro/wars/)

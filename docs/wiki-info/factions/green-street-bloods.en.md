@@ -256,10 +256,10 @@ Through this command those who are designated with the function of tester by the
 
 ## Useful Links
 
-- [Apply to Green Street Bloods](http://www.rpg.b-zone.ro/factions/apply/greenstreet)
-- [Members Green Street Bloods](http://www.rpg.b-zone.ro/factions/members/greenstreet)
-- [Complaints Green Street Bloods](http://www.rpg.b-zone.ro/factions/reports/greenstreet)
-- [Activity Reports Green Street Bloods](http://www.rpg.b-zone.ro/factions/factiogreenstreeteports/greenstreet)
-- [Logs Green Street Bloods](http://www.rpg.b-zone.ro/factions/logs/greenstreet)
-- [Applications List Green Street Bloods](http://www.rpg.b-zone.ro/factions/applications/greenstreet)
-- [Wars Page](http://www.rpg.b-zone.ro/wars/)
+- [Apply to Green Street Bloods](https://www.rpg.b-zone.ro/factions/apply/greenstreet)
+- [Members Green Street Bloods](https://www.rpg.b-zone.ro/factions/members/greenstreet)
+- [Complaints Green Street Bloods](https://www.rpg.b-zone.ro/factions/reports/greenstreet)
+- [Activity Reports Green Street Bloods](https://www.rpg.b-zone.ro/factions/factiogreenstreeteports/greenstreet)
+- [Logs Green Street Bloods](https://www.rpg.b-zone.ro/factions/logs/greenstreet)
+- [Applications List Green Street Bloods](https://www.rpg.b-zone.ro/factions/applications/greenstreet)
+- [Wars Page](https://www.rpg.b-zone.ro/wars/)

@@ -260,10 +260,10 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in The Tsar Bratva](http://www.rpg.b-zone.ro/factions/apply/tsarbratva)
-- [Membrii The Tsar Bratva](http://www.rpg.b-zone.ro/factions/members/tsarbratva)
-- [Reclamatii The Tsar Bratva](http://www.rpg.b-zone.ro/factions/reports/tsarbratva)
-- [Rapoarte de activitate The Tsar Bratva](http://www.rpg.b-zone.ro/factions/factiotsarbratvaeports/tsarbratva)
-- [Loguri The Tsar Bratva](http://www.rpg.b-zone.ro/factions/logs/tsarbratva)
-- [Lista cu aplicatii The Tsar Bratva](http://www.rpg.b-zone.ro/factions/applications/tsarbratva)
-- [Pagina cu Waruri](http://www.rpg.b-zone.ro/wars/)
+- [Aplica in The Tsar Bratva](https://www.rpg.b-zone.ro/factions/apply/tsarbratva)
+- [Membrii The Tsar Bratva](https://www.rpg.b-zone.ro/factions/members/tsarbratva)
+- [Reclamatii The Tsar Bratva](https://www.rpg.b-zone.ro/factions/reports/tsarbratva)
+- [Rapoarte de activitate The Tsar Bratva](https://www.rpg.b-zone.ro/factions/factiotsarbratvaeports/tsarbratva)
+- [Loguri The Tsar Bratva](https://www.rpg.b-zone.ro/factions/logs/tsarbratva)
+- [Lista cu aplicatii The Tsar Bratva](https://www.rpg.b-zone.ro/factions/applications/tsarbratva)
+- [Pagina cu Waruri](https://www.rpg.b-zone.ro/wars/)

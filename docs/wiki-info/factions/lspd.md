@@ -377,9 +377,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in LS Police Departament](http://www.rpg.b-zone.ro/factions/apply/lspd)
-- [Membrii LS Police Departament](http://www.rpg.b-zone.ro/factions/members/lspd)
-- [Reclamatii LS Police Departament](http://www.rpg.b-zone.ro/factions/reports/lspd)
-- [Rapoarte de activitate LS Police Departament](http://www.rpg.b-zone.ro/factions/factionReports/lspd)
-- [Loguri LS Police Departament](http://www.rpg.b-zone.ro/factions/logs/lspd)
-- [Lista cu aplicatii LS Police Departament](http://www.rpg.b-zone.ro/factions/applications/lspd)
+- [Aplica in LS Police Departament](https://www.rpg.b-zone.ro/factions/apply/lspd)
+- [Membrii LS Police Departament](https://www.rpg.b-zone.ro/factions/members/lspd)
+- [Reclamatii LS Police Departament](https://www.rpg.b-zone.ro/factions/reports/lspd)
+- [Rapoarte de activitate LS Police Departament](https://www.rpg.b-zone.ro/factions/factionReports/lspd)
+- [Loguri LS Police Departament](https://www.rpg.b-zone.ro/factions/logs/lspd)
+- [Lista cu aplicatii LS Police Departament](https://www.rpg.b-zone.ro/factions/applications/lspd)

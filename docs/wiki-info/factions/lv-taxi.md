@@ -166,9 +166,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi Utile
 
-- [Aplica in LV Taxi](http://www.rpg.b-zone.ro/factions/apply/lvtaxi)
-- [Membrii LV Taxi](http://www.rpg.b-zone.ro/factions/members/lvtaxi)
-- [Reclamatii LV Taxi](http://www.rpg.b-zone.ro/factions/reports/lvtaxi)
-- [Rapoarte de activitate LV Taxi](http://www.rpg.b-zone.ro/factions/factionReports/lvtaxi)
-- [Loguri LV Taxi](http://www.rpg.b-zone.ro/factions/logs/lvtaxi)
-- [Lista cu aplicatii LV Taxi](http://www.rpg.b-zone.ro/factions/applications/lvtaxi)
+- [Aplica in LV Taxi](https://www.rpg.b-zone.ro/factions/apply/lvtaxi)
+- [Membrii LV Taxi](https://www.rpg.b-zone.ro/factions/members/lvtaxi)
+- [Reclamatii LV Taxi](https://www.rpg.b-zone.ro/factions/reports/lvtaxi)
+- [Rapoarte de activitate LV Taxi](https://www.rpg.b-zone.ro/factions/factionReports/lvtaxi)
+- [Loguri LV Taxi](https://www.rpg.b-zone.ro/factions/logs/lvtaxi)
+- [Lista cu aplicatii LV Taxi](https://www.rpg.b-zone.ro/factions/applications/lvtaxi)

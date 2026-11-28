@@ -166,9 +166,9 @@ Through this command those who are designated with the tester function by the fa
 
 ## Useful Links
 
-- [Apply to SF Taxi](http://www.rpg.b-zone.ro/factions/apply/sftaxi)
-- [SF Taxi Members](http://www.rpg.b-zone.ro/factions/members/sftaxi)
-- [SF Taxi Complaints](http://www.rpg.b-zone.ro/factions/reports/sftaxi)
-- [SF Taxi Activity Reports](http://www.rpg.b-zone.ro/factions/factionReports/sftaxi)
-- [SF Taxi Logs](http://www.rpg.b-zone.ro/factions/logs/sftaxi)
-- [SF Taxi Applications List](http://www.rpg.b-zone.ro/factions/applications/sftaxi)
+- [Apply to SF Taxi](https://www.rpg.b-zone.ro/factions/apply/sftaxi)
+- [SF Taxi Members](https://www.rpg.b-zone.ro/factions/members/sftaxi)
+- [SF Taxi Complaints](https://www.rpg.b-zone.ro/factions/reports/sftaxi)
+- [SF Taxi Activity Reports](https://www.rpg.b-zone.ro/factions/factionReports/sftaxi)
+- [SF Taxi Logs](https://www.rpg.b-zone.ro/factions/logs/sftaxi)
+- [SF Taxi Applications List](https://www.rpg.b-zone.ro/factions/applications/sftaxi)

@@ -257,10 +257,10 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in Verdant Family](http://www.rpg.b-zone.ro/factions/apply/verdant)
-- [Membrii Verdant Family](http://www.rpg.b-zone.ro/factions/members/verdant)
-- [Reclamatii Verdant Family](http://www.rpg.b-zone.ro/factions/reports/verdant)
-- [Rapoarte de activitate Verdant Family](http://www.rpg.b-zone.ro/factions/factioverdanteports/verdant)
-- [Loguri Verdant Family](http://www.rpg.b-zone.ro/factions/logs/verdant)
-- [Lista cu aplicatii Verdant Family](http://www.rpg.b-zone.ro/factions/applications/verdant)
-- [Pagina cu Waruri](http://www.rpg.b-zone.ro/wars/)
+- [Aplica in Verdant Family](https://www.rpg.b-zone.ro/factions/apply/verdant)
+- [Membrii Verdant Family](https://www.rpg.b-zone.ro/factions/members/verdant)
+- [Reclamatii Verdant Family](https://www.rpg.b-zone.ro/factions/reports/verdant)
+- [Rapoarte de activitate Verdant Family](https://www.rpg.b-zone.ro/factions/factioverdanteports/verdant)
+- [Loguri Verdant Family](https://www.rpg.b-zone.ro/factions/logs/verdant)
+- [Lista cu aplicatii Verdant Family](https://www.rpg.b-zone.ro/factions/applications/verdant)
+- [Pagina cu Waruri](https://www.rpg.b-zone.ro/wars/)

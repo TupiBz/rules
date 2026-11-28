@@ -13,7 +13,7 @@ Pagina **Staff** reprezinta creierul comunitatii. Acolo se gasesc numele celor m
 
 In meniul din partea stanga sunt prezentate cele trei categorii de persoane ce fac parte din Staff. Fiecare sub-pagina cuprinde tabele informative ce prezinta numele membrului din Staff si data la care s-a logat ultima data.
 
-[STAFF RPG](http://www.rpg.b-zone.ro/staff)
+[STAFF RPG](https://www.rpg.b-zone.ro/staff)
 
 ## Admins
 

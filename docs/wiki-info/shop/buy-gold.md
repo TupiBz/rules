@@ -8,7 +8,7 @@ icon: material/currency-usd
     ![Gold shop B-Zone](/images/wiki/general/Gold_shop_bzone.png){ width=300" }
 </figure>
 
-Principala sursa de procurare a goldului (moneda premium a serverului B-Zone RPG) este reprezentata de [RPG Website](http://rpg.b-zone.ro).
+Principala sursa de procurare a goldului (moneda premium a serverului B-Zone RPG) este reprezentata de [RPG Website](https://www.rpg.b-zone.ro).
 
 ## Cum cumperi gold?
 

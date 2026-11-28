@@ -140,9 +140,9 @@ Prin aceasta comanda cei care sunt desemnati cu functia de tester de catre lider
 
 ## Legaturi utile
 
-- [Aplica in News Reporters](http://www.rpg.b-zone.ro/factions/apply/nr)
-- [Membrii News Reporters](http://www.rpg.b-zone.ro/factions/members/nr)
-- [Reclamatii News Reporters](http://www.rpg.b-zone.ro/factions/reports/nr)
-- [Rapoarte de activitate News Reporters](http://www.rpg.b-zone.ro/factions/factionReports/nr)
-- [Loguri News Reporters](http://www.rpg.b-zone.ro/factions/logs/nr)
-- [Lista cu aplicatii News Reporters](http://www.rpg.b-zone.ro/factions/applications/nr)
+- [Aplica in News Reporters](https://www.rpg.b-zone.ro/factions/apply/nr)
+- [Membrii News Reporters](https://www.rpg.b-zone.ro/factions/members/nr)
+- [Reclamatii News Reporters](https://www.rpg.b-zone.ro/factions/reports/nr)
+- [Rapoarte de activitate News Reporters](https://www.rpg.b-zone.ro/factions/factionReports/nr)
+- [Loguri News Reporters](https://www.rpg.b-zone.ro/factions/logs/nr)
+- [Lista cu aplicatii News Reporters](https://www.rpg.b-zone.ro/factions/applications/nr)

@@ -35,7 +35,7 @@ icon: material/magnify
         * Witness Statements suporta complet gameplay-ul co-op. Ambii jucatori pot colecta probe si intervieva martori, permitand finalizarea cazului mult mai rapid.
         * Un partener co-op trebuie sa participe efectiv la investigatie pentru a primi recompensa contractului.
 * **Skill 3 - Witness Statements** skill 3 continua ramura Witness Statements.
-    * Fiecare contract finalizat ofera cate **3 Puncte de Skill**.
+    * Fiecare contract finalizat ofera cate **4 Puncte de Skill**, respectiv **2 XP la Clan / Puncte de Maraton**.
 * **Skill 4 - 6 - Bullet Trajectory Reconstruction:** aceste niveluri se concentreaza pe reconstituirea traiectoriei gloantelor si pe o analiza mai avansata a scenei crimei.
     * ​​La skill 4, Detectivii deblocheaza un tip complet diferit de investigatie, concentrat pe probe balistice.
     * Jucatorul va fi trimis la o scena a crimei care contine mai multe puncte de impact ale gloantelor.

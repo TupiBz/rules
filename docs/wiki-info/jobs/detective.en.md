@@ -34,7 +34,7 @@ icon: material/magnify
         * Witness Statements fully supports co-op gameplay. Both players can gather evidence and interview witnesses, allowing the case to be completed much faster. 
         * A co-op partner must actively participate in the investigation to receive the contract reward.
 * **Skill 3 - Witness Statements:** This skill continues the Witness Statements branch.
-    * Each completed contract awards **3 Skill Points**, respectively **3 Clan XP / Marathon Points**.
+    * Each completed contract awards **4 Skill Points**, respectively **2 Clan XP / Marathon Points**.
 * **Skills 4 – 6 - Bullet Trajectory Reconstruction:** These levels focus on reconstructing bullet trajectories and performing a more advanced analysis of the crime scene. 
     * At Skill 4, Detectives unlock a completely different type of investigation focused on ballistic evidence. 
     * The player is sent to a crime scene containing multiple bullet impact points. 

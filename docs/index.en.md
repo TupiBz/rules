@@ -378,7 +378,7 @@ Examples of non-rp behavior:
 
 <span style="color:var(--pink);">6.1.3</span> The punishment <span style="color:red;">will grow with 3 extra days</span> for each extra offence.
 
-<span style="color:var(--pink);">6.1.4</span> It is not allowed to promote social media channels (youtube, tiktok, facebook, etc) on such chats (<span style="color:red;">punishment: kick</span>), except for channels belonging to the game staff or community YouTubers (ex: [b-zone.ro/bobo](https://b-zone.ro/bobo)).
+<span style="color:var(--pink);">6.1.4</span> It is not allowed to promote social media channels (youtube, tiktok, facebook, etc) on such chats (<span style="color:red;">punishment: kick</span>), except for channels belonging to the game staff or community Streamers (ex: [b-zone.ro/bobo](https://b-zone.ro/bobo)).
 
 ### Live or Event chat
 <span style="color:var(--pink);">6.2.1</span> It is forbidden to make bad jokes, mock, spam, use emoticons, use obscene signs (<span style="color:red;">punishment: kick/stopevent</span>).

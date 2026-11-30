@@ -641,8 +641,8 @@ Dupa ce ati efectuat modificarile dorite trebuie sa folositi butonul **Save** pe
 </div>
 
 <div style="display: flex; align-items: center; padding-bottom: 30px;">
-<img src="https://www.rpg.b-zone.ro/public/img/Badges/Youtuber.png" width="65" style="margin-right: 15px;">
-<div><b>YouTuber</b> - acordat jucatorilor care detin titlul de youtuber pe comunitate.</div>
+<img src="https://www.rpg.b-zone.ro/public/img/Badges/Streamer.png" width="65" style="margin-right: 15px;">
+<div><b>Streamer</b> - acordat jucatorilor care detin titlul de streamer pe comunitate.</div>
 </div>
 
 <div style="display: flex; align-items: center; padding-bottom: 30px;">

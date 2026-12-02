@@ -38,7 +38,7 @@ The electrician job ensures quick repair and maintenance of electrical installat
 * If you perform a wrong operation you will fail the job and an explosion will occur near you.
 * You can stop working using the [/killcp] command.
 * You can receive a random minigame between cutting wires (*see image #3*), connecting wires (*see image #4*) and voltage stabilization (*see image #5*). The wire cutting minigame will be available at any skill, wire connecting only at skills 4 - 10 and voltage stabilization at skills 8 - 10. The chosen minigame is random depending on the skill you have.
-* Depending on the skill you have, you will also receive **1** Skill Point/XP Marathon/XP Clan at skills **1 - 4**, **2** Skill Point/XP Marathon/XP Clan at skills **5 - 6**, **3** Skill Point/XP Marathon/XP Clan at skills **7 - 10**.
+* Depending on the skill you have, you will also receive **1** Skill Point/XP Marathon/XP Clan at skills **1 - 4**, **2** Skill Point/XP Marathon/XP Clan at skills **5 - 6**, **3** Skill Points and **4** XP Marathon/XP Clan at skills **7 - 10**.
 * The job can be started even if you have or do not have a clean record (with/without having wanted).
 
 ## Earnings and particularities based on skill

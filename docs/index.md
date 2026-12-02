@@ -379,7 +379,7 @@ Exemple de comportament non-rp:
 
 <span style="color:var(--pink);">6.1.3</span> Sanctiunea <span style="color:red;">va creste cu 3 zile in plus</span> la fiecare abatere suplimentara.
 
-<span style="color:var(--pink);">6.1.4</span> Nu este permisa promovarea de continut social media (youtube, tiktok, facebook, etc) pe aceste chaturi (<span style="color:red;">sanctiune: kick</span>), cu exceptia canalelor care apartin celor din stafful jocului sau a YouTuberilor comunitatii (ex: [b-zone.ro/bobo](https://b-zone.ro/bobo)).
+<span style="color:var(--pink);">6.1.4</span> Nu este permisa promovarea de continut social media (youtube, tiktok, facebook, etc) pe aceste chaturi (<span style="color:red;">sanctiune: kick</span>), cu exceptia canalelor care apartin celor din stafful jocului sau a Streamerilor comunitatii (ex: [b-zone.ro/bobo](https://b-zone.ro/bobo)).
 
 ### Live sau Event chat
 <span style="color:var(--pink);">6.2.1</span> Nu sunt permise glumele proaste, batjocura, caterinca excesiva, emoticoanele, semnele obscene, spamul (<span style="color:red;">sanctiune: kick/stopevent</span>).

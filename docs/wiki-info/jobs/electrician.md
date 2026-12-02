@@ -39,7 +39,7 @@ Jobul de electrician asigura repararea si mentenanta rapida a instalatiilor elec
 * In caz de efectuati o operatiune gresita veti esua jobul si se va produce o explozie langa voi.
 * Puteti inceta munca folosind comanda [/killcp].
 * Puteti primi un minigame random intre taierea firelor (*vezi imaginea #3*), conectarea firelor (*vezi imaginea #4*) si stabilizarea tensiunii (*vezi imaginea #5*). Minigame-ul cu taierea firelor va fi disponibil la orice skill, conectarea firelor doar la skillurile 4 - 10 si stabilizarea tensiunii la skillurile 8 - 10. Minigame-ul ales este random in functie de skillul pe care-l aveti.
-* In functie de skillul avut veti primi si **1** Skill Point/XP Maraton/XP Clan la skillurile **1 - 4**, **2** Skill Point/XP Maraton/XP Clan la skillurile **5 - 6**, **3** Skill Point/XP Maraton/XP Clan la skillurile **7 - 10**.
+* In functie de skillul avut veti primi si **1** Skill Point/XP Maraton/XP Clan la skillurile **1 - 4**, **2** Skill Point/XP Maraton/XP Clan la skillurile **5 - 6**, **3** Skill Point si **4** XP Maraton/XP Clan la skillurile **7 - 10**.
 * Jobul poate fi inceput chiar daca aveti sau nu cazierul curat (cu/fara a avea wanted).
 
 ## Castigul si particularitati in functie de skill

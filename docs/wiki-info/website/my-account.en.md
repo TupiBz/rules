@@ -642,8 +642,8 @@ After you have made the desired modifications you need to use the **Save** butto
 </div>
 
 <div style="display: flex; align-items: center; padding-bottom: 30px;">
-<img src="https://www.rpg.b-zone.ro/public/img/Badges/Youtuber.png" width="65" style="margin-right: 15px;">
-<div><b>YouTuber</b> - awarded to players who hold the title of YouTuber in the community.</div>
+<img src="https://www.rpg.b-zone.ro/public/img/Badges/Streamer.png" width="65" style="margin-right: 15px;">
+<div><b>Streamer</b> - awarded to players who hold the title of Streamer in the community.</div>
 </div>
 
 <div style="display: flex; align-items: center; padding-bottom: 30px;">

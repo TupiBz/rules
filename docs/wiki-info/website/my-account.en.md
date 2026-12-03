@@ -773,6 +773,10 @@ After you have made the desired modifications you need to use the **Save** butto
 <div><b>2025 Halloween Quest</b> - awarded to players who have completed the quest on the occasion of Halloween in 2026.</div>
 </div>
 
+<div style="display: flex; align-items: center; padding-bottom: 30px;">
+<img src="https://www.rpg.b-zone.ro/public/img/Badges/2026_Great_Union.png" width="65" style="margin-right: 15px;">
+<div><b>2026 Great Union Quest</b> - awarded to players who have completed the quest on the occasion of Union Day in 2026.</div>
+</div>
 
 
 #### Badges awarded at Battlepass on Discord
@@ -806,6 +810,12 @@ After you have made the desired modifications you need to use the **Save** butto
 <img src="https://www.rpg.b-zone.ro/public/img/Badges/2026_Easter_B-Pass.png" width="65" style="margin-right: 15px;">
 <div><b>2026 Easter B-Pass</b> - awarded to players who have completed the Battlepass on Discord.B-Zone.Ro.</div>
 </div>
+
+<div style="display: flex; align-items: center; padding-bottom: 30px;">
+<img src="https://www.rpg.b-zone.ro/public/img/Badges/2026_Christmas_B-Pass.png" width="65" style="margin-right: 15px;">
+<div><b>2026 Christmas B-Pass</b> - awarded to players who have completed the Battlepass on Discord.B-Zone.Ro.</div>
+</div>
+
 
 
 #### Badges awarded at World Cup 2026

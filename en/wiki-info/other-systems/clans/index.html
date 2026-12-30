@@ -9767,6 +9767,7 @@ The XP accumulated by a player remains even if they leave the clan and return la
 <li>90 XP maximum per member, 1.4x XP per activity.</li>
 <li>1 HQ Claim<ul>
 <li>With this, the clan owner can claim an available clan HQ on the map using the <strong>/claimhq</strong> command at the HQ entrance, <em>image #4</em>.</li>
+<li>The clan must also meet the conditions from the <strong>Clan Inactivity</strong> chapter.</li>
 <li>There is the possibility to buy additional HQ Claims from /shop if the owner wants to change their HQ.</li>
 <li>Giving up an HQ is done through the <strong>/leavehq</strong> command.</li>
 <li>Claimed HQs automatically receive the standard interior: <strong>Off Track Betting</strong>.</li>
@@ -10306,6 +10307,8 @@ The XP accumulated by a player remains even if they leave the clan and return la
 <li>You can use the /corder command to order the desired weapon pack.</li>
 <li>The command can be used once every <strong>60 seconds</strong>.</li>
 <li>You can only order a pack if you have a valid weapon license.</li>
+<li>By default, only members with <strong>rank 5 or higher</strong> can order. The clan owner can change the minimum rank with /cwithdrawpower corder &lt; 1-6 &gt;.</li>
+<li>The materials for an order are taken from the clan safe and count towards the daily materials limit of the member. If an order costs more than what is left of the limit, it is refused. The clan owner has no limit.</li>
 </ul>
 <h2 id="clan-hq">Clan HQ<a class="headerlink" href="#clan-hq" title="Permanent link">&para;</a></h2>
 <ul>
@@ -10318,14 +10321,15 @@ The XP accumulated by a player remains even if they leave the clan and return la
 <p><em>Note: Clan HQ interiors can be found <a href="https://weedarr.wikidot.com/interior">here</a>.</em></p>
 <h3 id="clan-inactivity">Clan Inactivity<a class="headerlink" href="#clan-inactivity" title="Permanent link">&para;</a></h3>
 <p>Once a clan is considered inactive, its HQ is taken away so it can be taken by another more active clan.
-The criteria for releasing HQs are as follows:</p>
+To keep its HQ, a clan needs every month:</p>
 <ul>
-<li>clan seniority minimum 1 month.</li>
-<li>under 10 members.</li>
-<li>XP accumulated over a month under 11,000.</li>
+<li>at least <strong>3 active players</strong> (<strong>2</strong> for clans older than 2 years). An active player is a member with at least <strong>5 real hours</strong> played that month who joined the clan at least <strong>7 days</strong> before the end of the month.</li>
+<li>at least <strong>500 clan XP</strong> earned by its members that month. The XP a member earned stays with the clan after they leave.</li>
 </ul>
-<p>Only clans that meet these conditions will be left without a clan HQ and monthly XP is reset at the beginning of each month.
-Monthly XP can be tracked using the [/claninfo] command in-game or on the website on the clan page. The XP progress section will be visible on the website only for clans under 10 members, with a minimum seniority of 1 month and that own an HQ.</p>
+<p>A clan that misses either condition loses its HQ on the 1st of the next month. Clans younger than 30 days keep their HQ. From the 20th, the clan gets warnings in the clan chat.
+Expired clans lose their HQ 7 days after they expire and cannot use <strong>/claimhq</strong>.
+A clan that loses its HQ gets the HQ Claim back. <strong>/claimhq</strong> requires the same numbers, counted on the current or the previous month, and only members who have been in the clan for at least 7 days when the command is used count.
+Monthly XP and active players can be tracked using the [/claninfo] command in-game, and on the website on the clan page for clans that own an HQ.</p>
 <h2 id="clan-vehicles">Clan Vehicles<a class="headerlink" href="#clan-vehicles" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Clans can own vehicles <strong>starting at level 6</strong>.<ul>
@@ -10427,6 +10431,7 @@ Monthly XP can be tracked using the [/claninfo] command in-game or on the websit
 <h3 id="corder">/corder<a class="headerlink" href="#corder" title="Permanent link">&para;</a></h3>
 <ul>
 <li>This command allows you to get weapons from the clan HQ.</li>
+<li>The minimum rank is set by the clan owner with /cwithdrawpower corder &lt; 1-6 &gt; (rank 5 by default).</li>
 <li>There are 4 weapon packs in total:<ul>
 <li>Order 1: Deagle - 75 bullets.</li>
 <li>Order 2: Deagle - 75 bullets + AK-47 - 200 bullets.</li>
@@ -10500,7 +10505,7 @@ Monthly XP can be tracked using the [/claninfo] command in-game or on the websit
 <h3 id="clanwithdraw">/clanwithdraw<a class="headerlink" href="#clanwithdraw" title="Permanent link">&para;</a></h3>
 <ul>
 <li>This command will allow you to withdraw money, materials or drugs from the clan safe: /clanwithdraw &lt; money/materials/drugs &gt; &lt; amount &gt;.</li>
-<li>The clan owner has no daily limit. Other members can withdraw at most $250,000, 200,000 materials and 400 drugs per day, and the owner can change these limits for each member from /clanmembers, under Change clan powers. Materials spent with /corder also count towards this limit.</li>
+<li>The clan owner has no daily limit. Other members can withdraw at most $250,000, 200,000 materials and 400 drugs per day, and the owner can change these limits for each member from /clanmembers, under Change clan powers. Materials spent with /corder also count towards this limit, and /corder no longer works once the limit is reached.</li>
 </ul>
 <h3 id="clandeposit">/clandeposit<a class="headerlink" href="#clandeposit" title="Permanent link">&para;</a></h3>
 <ul>
@@ -10511,6 +10516,8 @@ Monthly XP can be tracked using the [/claninfo] command in-game or on the websit
 <h3 id="cwithdrawpower">/cwithdrawpower<a class="headerlink" href="#cwithdrawpower" title="Permanent link">&para;</a></h3>
 <ul>
 <li>This command allows setting a minimum rank for withdrawing money, materials or drugs with /clanwithdraw.</li>
+<li>It also sets the minimum rank for ordering weapons with /corder.</li>
+<li>Only the clan owner can use it: /cwithdrawpower &lt; money/drugs/materials/corder &gt; &lt; rank 1-6 &gt;.</li>
 </ul>
 <h3 id="claimhq">/claimhq<a class="headerlink" href="#claimhq" title="Permanent link">&para;</a></h3>
 <ul>
@@ -10578,7 +10585,7 @@ Monthly XP can be tracked using the [/claninfo] command in-game or on the websit
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 23, 2026 08:19:14 UTC">November 23, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 30, 2026 08:20:26 UTC">December 30, 2026</span>
   </span>
 
     

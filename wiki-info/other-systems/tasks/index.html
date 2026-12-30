@@ -8418,11 +8418,11 @@
 <li>​Sistemul de Task-uri Zilnice este o lista simpla, liniara, un Sistem Grila 3x3 extrem de interactiv (tip Bingo).</li>
 <li>Jucatorii trebuie sa formeze linii (orizontale, verticale sau diagonale) pentru a-si maximiza platile zilnice.</li>
 <li>Pentru a accesa noua interfata dinamica, jucatorii trebuie sa foloseasca comanda (<strong>/tasks</strong>).</li>
-<li>Pentru a asigura diversitatea si a preveni ca sistemul sa se simta repetitiv, un set masiv de <strong>82 de task-uri</strong> unice exista in total, acoperind toate aspectele serverului (condus, munca la joburi, explorare, cumparaturi, interactiune etc.).</li>
+<li>Pentru a asigura diversitatea si a preveni ca sistemul sa se simta repetitiv, un set masiv de <strong>87 de task-uri</strong> unice exista in total, acoperind toate aspectele serverului (condus, munca la joburi, explorare, cumparaturi, interactiune etc.).</li>
 <li>Aceste task-uri sunt impartite in 3 niveluri de dificultate, care sunt distribuite strategic in grila 3x3 de catre algoritmul serverului:</li>
 </ul>
 <details style="border: 2px solid rgb(46, 204, 113); border-radius: 12px; padding: 15px; background: rgba(0, 0, 0, 0.1); color: white; transition: 0.3s ease;">
-  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(46, 204, 113);">43 Task-urilor Usoare</summary>
+  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(46, 204, 113);">44 Task-urilor Usoare</summary>
   <div style="padding: 20px 0 0 20px; font-size: 16px;">
     1. Salută un jucător (folosește /wave în fața lui)<br>
     2. Mănâncă 3 hotdogi<br>
@@ -8467,11 +8467,12 @@
     41. Aruncă 5 fumigene (cumpără-le dintr-un 24/7)<br>
     42. Cumpără o lopată de la afacerea Farmer (/buy)<br>
     43. Vizitează un HQ de facțiune<br>
+    44. Finalizează o cursă completă ca Șofer de Autobuz (/work)<br>
 </div>
 </details>
 
 <details style="border: 2px solid rgb(243, 156, 18); border-radius: 12px; padding: 15px; background: rgba(0, 0, 0, 0.1); color: white; transition: 0.3s ease;">
-  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(243, 156, 18);">22 Task-urilor Medii</summary>
+  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(243, 156, 18);">24 Task-urilor Medii</summary>
   <div style="padding: 20px 0 0 20px; font-size: 16px;">
     1. Condu 30 de kilometri cu o mașină<br>
     2. Zboară 40 de kilometri cu un avion sau elicopter<br>
@@ -8495,11 +8496,13 @@
     20. Eliberează un prizonier ca avocat<br>
     21. Cumpără un mandat de la primărie/poliție<br>
     22. Mergi pe o bicicletă cel puțin 10 kilometri<br>
+    23. Oferă restul corect de 5 ori la Casa de Bilete ca Șofer de Autobuz<br>
+    24. Încarcă 5 bagaje în autocar ca Șofer de Autobuz<br>
 </div>
 </details>
 
 <details style="border: 2px solid rgb(231, 76, 60); border-radius: 12px; padding: 15px; background: rgba(0, 0, 0, 0.1); color: white; transition: 0.3s ease;">
-  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(231, 76, 60);">17 Task-urilor Grele</summary>
+  <summary style="cursor: pointer; font-weight: bold; font-size: 16px; color: rgb(231, 76, 60);">19 Task-urilor Grele</summary>
   <div style="padding: 20px 0 0 20px; font-size: 16px;">
     1. Completează 3 livrări ca Trucker în locații diferite<br>
     2. Finalizează cu succes un jaf (rob)<br>
@@ -8518,6 +8521,8 @@
     15. Mergi pe o roată (wheelie) pe o motocicletă cel puțin 10 kilometri<br>
     16. Muncește la 3 joburi diferite<br>
     17. Jefuiește (pickpocket) 3 jucători diferiți<br>
+    18. Ajungi la timp la 15 stații ca Șofer de Autobuz<br>
+    19. Finalizează 2 curse în Las Venturas ca Șofer de Autobuz<br>
 </div>
 </details>
 
@@ -8555,6 +8560,10 @@
 <li><strong>Pagina 3 (Recompense Zilnice Pasive):</strong> <ul>
 <li>Afiseaza o lista clara a recompenselor clasice bazate pe orele jucate (bonusurile de 3, 4, 6 si 10 ore jucate).</li>
 <li>Jucatorii isi pot verifica acum cu usurinta orele jucate din ziua respectiva si pot vedea exact ce avantaje vor debloca la urmatorul prag.</li>
+<li>Orele pentru aceste bonusuri se reseteaza zilnic la 00:00.</li>
+<li>Bonusurile de 6 si 10 ore cer si <strong>2 ore reale</strong> jucate in ziua respectiva (timpul jucat fara AFK sau /sleep, numarat de la 00:00). Bonusul de 10 ore cere inca 2 ore reale de fiecare data cand este primit din nou in aceeasi zi (4 ore reale pentru al doilea, 6 pentru al treilea). Pagina afiseaza minutele reale langa aceste bonusuri.</li>
+<li>Daca jucatorul nu are inca destule ore reale, bonusul il asteapta si este primit la primul payday dupa ce le atinge.</li>
+<li>Pagina afiseaza si bonusul primit cand serverul atinge <strong>800 de jucatori</strong> intre <strong>18:00 si 22:00</strong>, acordat jucatorilor cu 2 ore reale jucate in ziua respectiva.</li>
 </ul>
 </li>
 </ul>
@@ -8580,7 +8589,7 @@
     <span class="md-icon" title="Ultima actualizare">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="10 mai 2026 12:17:36 UTC">10 mai 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="30 decembrie 2026 08:20:26 UTC">30 decembrie 2026</span>
   </span>
 
     
